@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://mgg6acxntcmu"]
+
+[ext_resource type="Script" uid="uid://m14wjlo8mfv" path="res://Scripts/bed_wall_node_2d.gd" id="1_rxjtg"]
+[ext_resource type="Texture2D" uid="uid://wni24t5gtkg0" path="res://Resources/Art/FrogEscapeWallBed@2x.png" id="1_ttc52"]
+[ext_resource type="Texture2D" uid="uid://bsf1kef1f5lwv" path="res://Resources/Art/FrogDarkWallBed@0.75x.png" id="2_bp0sp"]
+[ext_resource type="PackedScene" uid="uid://cvqtpbmfbpf8k" path="res://Scenes/uiButtons.tscn" id="3_bp0sp"]
+[ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="5_h6su8"]
+[ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="6_5ts6n"]
+[ext_resource type="Texture2D" uid="uid://bo6kyh1gkfr2c" path="res://Resources/Art/FrogEscapeBasketClosed@2x.png" id="7_h6su8"]
+[ext_resource type="Script" uid="uid://cql6ixsii2gsg" path="res://Scripts/basket.gd" id="7_u8088"]
+[ext_resource type="Texture2D" uid="uid://u0dmrt206a2k" path="res://Resources/Art/FrogEscapeBasketOpen@2x.png" id="8_4f2j3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
+size = Vector2(433, 270)
+
+[node name="BedWallNode2D" type="Node2D" unique_id=670338641]
+script = ExtResource("1_rxjtg")
+
+[node name="BedWallLight" type="Sprite2D" parent="." unique_id=202457910]
+position = Vector2(962.9999, 539)
+texture = ExtResource("1_ttc52")
+
+[node name="BedWallDark" type="Sprite2D" parent="." unique_id=568003120]
+visible = false
+position = Vector2(960.4482, 538.87494)
+texture = ExtResource("2_bp0sp")
+
+[node name="UI" parent="." unique_id=1264081169 instance=ExtResource("3_bp0sp")]
+visible = false
+
+[node name="RightButton" type="TextureButton" parent="." unique_id=1541163325]
+offset_left = 1547.0
+offset_top = 477.0
+offset_right = 1587.0
+offset_bottom = 593.0
+texture_normal = ExtResource("5_h6su8")
+
+[node name="LeftButton" type="TextureButton" parent="." unique_id=1804756836]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("6_5ts6n")
+
+[node name="Basket" type="Area2D" parent="." unique_id=1259947941]
+script = ExtResource("7_u8088")
+
+[node name="FrogEscapeBasketOpen_2x" type="Sprite2D" parent="Basket" unique_id=532959350]
+visible = false
+position = Vector2(1493, 865)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("8_4f2j3")
+
+[node name="FrogEscapeBasketClosed_2x" type="Sprite2D" parent="Basket" unique_id=114801082]
+position = Vector2(1441, 891)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("7_h6su8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Basket" unique_id=1165277989]
+position = Vector2(1448.5, 870)
+shape = SubResource("RectangleShape2D_j6pv1")
+
+[connection signal="pressed" from="RightButton" to="." method="_on_right_button_pressed"]
+[connection signal="pressed" from="LeftButton" to="." method="_on_left_button_pressed"]

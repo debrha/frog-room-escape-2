@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://ny66maocwfgi"]
+
+[ext_resource type="Script" uid="uid://b7m36hpmyji4" path="res://Scripts/desk_wall_node_2d.gd" id="1_k351o"]
+[ext_resource type="Texture2D" uid="uid://54sfk1rwynti" path="res://Resources/Art/FrogEscapeWallDesk@2x.png" id="1_vd6dm"]
+[ext_resource type="Texture2D" uid="uid://bldwhs72ma2t5" path="res://Resources/Art/FrogDarkWallDesk.png" id="2_8t2ef"]
+[ext_resource type="Texture2D" uid="uid://cxjvcbd2d2s21" path="res://Resources/Art/FrogEscapeArtboard 16@2x.png" id="4_al53h"]
+[ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="4_gu2ml"]
+[ext_resource type="Texture2D" uid="uid://cgg2ai62cxarw" path="res://Resources/Art/FrogEscapeWindowOpen2@0.75x.png" id="5_4j2kq"]
+[ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_61b0i"]
+[ext_resource type="Script" uid="uid://depov6pwp6amq" path="res://Scripts/path_follow_2d.gd" id="5_quqh1"]
+[ext_resource type="Script" uid="uid://d3ems1wjtr231" path="res://Scripts/window_clickable.gd" id="5_sovrl"]
+[ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="5_xx0g1"]
+[ext_resource type="Texture2D" uid="uid://murjax8g7sxa" path="res://Resources/Art/FrogEscapeWindowClosed2_1@0.75x.png" id="6_sovrl"]
+[ext_resource type="Script" uid="uid://ui1vi4ue2flx" path="res://Scripts/curtain_closed.gd" id="7_4j2kq"]
+[ext_resource type="Texture2D" uid="uid://bs002avj7wghk" path="res://Resources/Art/FrogEscapeCurtainClosed@2x.png" id="7_iw42r"]
+[ext_resource type="Texture2D" uid="uid://b2jj84qf3i8p7" path="res://Resources/Art/WindowWithCurtain.png" id="10_kutoq"]
+[ext_resource type="Script" uid="uid://baoo8upkc50t4" path="res://Scripts/desk_clickable.gd" id="12_iw42r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iw42r"]
+
+[sub_resource type="Curve2D" id="Curve2D_quqh1"]
+bake_interval = 74.82
+_data = {
+"points": PackedVector2Array(-46.46792, 84.2231, 46.46792, -84.2231, 391, 350, -24.20204, -4.840408, 0, 0, 591, 408, -47.713013, 34.487724, 47.713013, -34.487724, 674, 386, 0, 0, 0, 0, 700, 336, 90.60305, 48.836548, -90.60305, -48.836548, 642, 215, 0, -32.914776, 0, 32.914776, 511, 344, 9.680816, -38.723263, -9.680816, 38.723263, 509, 470, -69.70187, 209.10562, 69.70187, -209.10562, 391, 350)
+}
+point_count = 8
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bpa3v"]
+size = Vector2(344, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
+size = Vector2(832, 248)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
+size = Vector2(603, 271)
+
+[node name="DeskWallNode2d" type="Node2D" unique_id=1780772057]
+script = ExtResource("1_k351o")
+
+[node name="DeskWallLight" type="Sprite2D" parent="." unique_id=376201624]
+position = Vector2(960, 540)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_vd6dm")
+
+[node name="DeskWallDark" type="Sprite2D" parent="." unique_id=675268010]
+visible = false
+position = Vector2(960, 540)
+texture = ExtResource("2_8t2ef")
+
+[node name="FrogEscapeArtboard16_2x" type="Sprite2D" parent="." unique_id=262265894]
+visible = false
+position = Vector2(629.00006, 366)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("4_al53h")
+
+[node name="Firefly" type="Area2D" parent="." unique_id=702530642]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Firefly" unique_id=45616092]
+sprite_frames = SubResource("SpriteFrames_iw42r")
+
+[node name="Path2D" type="Path2D" parent="Firefly" unique_id=1027459757]
+position = Vector2(-20, 28)
+curve = SubResource("Curve2D_quqh1")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Firefly/Path2D" unique_id=1951534611]
+position = Vector2(697.0627, 344.79453)
+rotation = -2.1829638
+progress = 364.5807
+script = ExtResource("5_quqh1")
+
+[node name="Sprite2D" type="Sprite2D" parent="Firefly/Path2D/PathFollow2D" unique_id=1193449726]
+position = Vector2(3.5023112, -1.9323044)
+rotation = 1.415462
+texture = ExtResource("5_xx0g1")
+
+[node name="WindowClickable" type="Area2D" parent="." unique_id=14198234]
+script = ExtResource("5_sovrl")
+
+[node name="FrogEscapeWindowOpen2_0_75x" type="Sprite2D" parent="WindowClickable" unique_id=1543513226]
+visible = false
+position = Vector2(712, 367)
+texture = ExtResource("5_4j2kq")
+
+[node name="FrogEscapeWindowClosed21_0_75x" type="Sprite2D" parent="WindowClickable" unique_id=1376554436]
+position = Vector2(624, 366)
+texture = ExtResource("6_sovrl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WindowClickable" unique_id=162769487]
+position = Vector2(639, 390)
+shape = SubResource("RectangleShape2D_bpa3v")
+
+[node name="WindowWithCurtain" type="Sprite2D" parent="WindowClickable" unique_id=1727453370]
+position = Vector2(81, 328)
+texture = ExtResource("10_kutoq")
+
+[node name="CurtainClosed" type="Area2D" parent="." unique_id=352482113]
+script = ExtResource("7_4j2kq")
+
+[node name="FrogEscapeCurtainClosed_2x" type="Sprite2D" parent="CurtainClosed" unique_id=1205024841]
+position = Vector2(374, 348)
+scale = Vector2(0.36, 0.36)
+texture = ExtResource("7_iw42r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CurtainClosed" unique_id=862290851]
+position = Vector2(406, 609)
+shape = SubResource("RectangleShape2D_tnmu5")
+
+[node name="RightButton1" type="TextureButton" parent="." unique_id=1443094025]
+offset_left = 1547.0
+offset_top = 477.0
+offset_right = 1587.0
+offset_bottom = 593.0
+texture_normal = ExtResource("4_gu2ml")
+
+[node name="LeftButton1" type="TextureButton" parent="." unique_id=782517967]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("5_61b0i")
+
+[node name="DeskClickable" type="Area2D" parent="." unique_id=1359416706]
+script = ExtResource("12_iw42r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeskClickable" unique_id=1419186334]
+position = Vector2(1229.5, 445.5)
+shape = SubResource("RectangleShape2D_j6pv1")
+
+[connection signal="pressed" from="RightButton1" to="." method="_on_right_button_1_pressed"]
+[connection signal="pressed" from="LeftButton1" to="." method="_on_left_button_1_pressed"]
+[connection signal="input_event" from="DeskClickable" to="DeskClickable" method="_on_input_event"]

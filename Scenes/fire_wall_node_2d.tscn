@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c4why1ve1sgmr"]
+
+[ext_resource type="Script" uid="uid://chj25y1qef0jv" path="res://Scripts/fire_wall_node_2d.gd" id="1_n6d1y"]
+[ext_resource type="Texture2D" uid="uid://b6kk6egffcxkm" path="res://Resources/Art/WallFire.png" id="2_7pali"]
+[ext_resource type="Texture2D" uid="uid://dqol5jxa7tiuq" path="res://Resources/Art/FrogDarkWallFire.png" id="2_c2f58"]
+[ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="4_4u76b"]
+[ext_resource type="Texture2D" uid="uid://mmamqb413iqo" path="res://Resources/Art/FrogEscapeScarf@2x.png" id="4_h6sxt"]
+[ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_h6sxt"]
+[ext_resource type="Texture2D" uid="uid://bnuteji0mwnok" path="res://Resources/Art/FrogEscapeDarkLit Fireplace@2x.png" id="7_h6sxt"]
+[ext_resource type="Script" uid="uid://c2wf2th1t4hs4" path="res://Scripts/fire.gd" id="7_rw1ao"]
+[ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
+size = Vector2(216, 279)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
+size = Vector2(87, 307)
+
+[node name="FireWallNode2D" type="Node2D" unique_id=884742382]
+script = ExtResource("1_n6d1y")
+
+[node name="FireWallLight" type="Sprite2D" parent="." unique_id=186693020]
+position = Vector2(960, 540)
+texture = ExtResource("2_7pali")
+
+[node name="FireWallDark" type="Sprite2D" parent="." unique_id=2091251272]
+visible = false
+position = Vector2(960, 540)
+texture = ExtResource("2_c2f58")
+
+[node name="Fire" type="Area2D" parent="." unique_id=998355920]
+script = ExtResource("7_rw1ao")
+
+[node name="FrogEscapeDarkLitFireplace_2x" type="Sprite2D" parent="Fire" unique_id=1421401512]
+visible = false
+position = Vector2(1009.00006, 630)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("7_h6sxt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fire" unique_id=675444646]
+position = Vector2(962, 720.5)
+shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="Scarf" type="Area2D" parent="." unique_id=527452123]
+position = Vector2(-99, -2)
+script = ExtResource("8_7pali")
+
+[node name="FrogEscapeScarf_2x" type="Sprite2D" parent="Scarf" unique_id=1522127533]
+position = Vector2(1555, 447)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("4_h6sxt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Scarf" unique_id=2064164283]
+position = Vector2(1539.5, 302.5)
+shape = SubResource("RectangleShape2D_tnmu5")
+
+[node name="RightButton3" type="TextureButton" parent="." unique_id=1338782816]
+offset_left = 1547.0
+offset_top = 477.0
+offset_right = 1587.0
+offset_bottom = 593.0
+texture_normal = ExtResource("4_4u76b")
+
+[node name="LeftButton3" type="TextureButton" parent="." unique_id=46141486]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("5_h6sxt")
+
+[connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
+[connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]

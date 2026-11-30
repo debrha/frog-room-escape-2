@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://cf56marrlwhik"]
+
+[ext_resource type="Script" uid="uid://dh2eqe6u6aaej" path="res://inventoryUI.gd" id="1_2xnty"]
+[ext_resource type="Texture2D" uid="uid://cjuj1dopwu11e" path="res://Resources/Art/InventoryShadow3.png" id="2_ut0it"]
+[ext_resource type="Script" uid="uid://duhc2jvlc64fk" path="res://Scripts/inventory.gd" id="3_ut0it"]
+
+[node name="InventoryUI" type="Control" unique_id=440488899]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_2xnty")
+
+[node name="Panel" type="Panel" parent="." unique_id=981582308]
+layout_mode = 0
+offset_left = 1740.0
+offset_top = -2.9999924
+offset_right = 1928.0
+offset_bottom = 1085.0
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=2000817429]
+custom_maximum_size = Vector2(200, 1100)
+layout_mode = 0
+offset_left = 5.0
+offset_top = 6.9999924
+offset_right = 185.0
+offset_bottom = 1087.0
+
+[node name="ColorRect" type="ColorRect" parent="Panel/GridContainer" unique_id=234023716]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D1" type="Sprite2D" parent="Panel/GridContainer/ColorRect" unique_id=597353998]
+position = Vector2(91, 91)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect2" type="ColorRect" parent="Panel/GridContainer" unique_id=1386446553]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Panel/GridContainer/ColorRect2" unique_id=1741001238]
+position = Vector2(90.99988, 85.99997)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect3" type="ColorRect" parent="Panel/GridContainer" unique_id=601963953]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="Panel/GridContainer" unique_id=881007773]
+position = Vector2(91, 389)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect4" type="ColorRect" parent="Panel/GridContainer" unique_id=49911283]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D4" type="Sprite2D" parent="Panel/GridContainer/ColorRect4" unique_id=1107267809]
+position = Vector2(90.99988, 76)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect5" type="ColorRect" parent="Panel/GridContainer" unique_id=1371929044]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Panel/GridContainer/ColorRect5" unique_id=1581659093]
+position = Vector2(91, 70.99994)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect6" type="ColorRect" parent="Panel/GridContainer" unique_id=1400974451]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D6" type="Sprite2D" parent="Panel/GridContainer/ColorRect6" unique_id=259880316]
+position = Vector2(91.00012, 65.99994)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="ColorRect7" type="ColorRect" parent="Panel/GridContainer" unique_id=2135048956]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+color = Color(1, 0, 1, 0)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Panel/GridContainer/ColorRect7" unique_id=1783363672]
+position = Vector2(91, 59)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ut0it")
+
+[node name="InventoryButton" type="Button" parent="." unique_id=1776411175]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="InventoryManager" type="Node" parent="." unique_id=1804774031]
+script = ExtResource("3_ut0it")

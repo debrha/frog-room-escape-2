@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://b3t3sipis5oll"]
+
+[ext_resource type="Script" uid="uid://bc3sskauskpep" path="res://Scripts/desk_close_up.gd" id="1_hxauv"]
+[ext_resource type="Texture2D" uid="uid://ceebpbgwqf0kx" path="res://Resources/Art/FrogEscapeDarkDeskCloseup@2x.png" id="1_mltjd"]
+[ext_resource type="Texture2D" uid="uid://cpg1nkog6ujys" path="res://Resources/Art/FrogEscapeDarkDrawerSmallOpen@2x.png" id="2_i5sw8"]
+[ext_resource type="Texture2D" uid="uid://doh6fyqq3e30y" path="res://Resources/Art/FrogEscapeDarkDrawerLargeOpen@2x.png" id="3_a83ub"]
+[ext_resource type="Script" uid="uid://yeumldni5i14" path="res://Scripts/drawer_small.gd" id="3_m6tib"]
+[ext_resource type="Texture2D" uid="uid://cy2ohbcctff81" path="res://Resources/Art/FrogEscapeDarkDesktopOnly@2x.png" id="4_76bbf"]
+[ext_resource type="Texture2D" uid="uid://ct5rrmkl8ygnj" path="res://Resources/Art/FrogEscapeDarkKey@2x.png" id="4_a83ub"]
+[ext_resource type="Texture2D" uid="uid://d0aewpr8fg4q8" path="res://Resources/Art/FrogEscapeDarkMap@2x.png" id="5_76bbf"]
+[ext_resource type="Script" uid="uid://dd384oueewvxr" path="res://Scripts/drawer_big.gd" id="6_pp2ml"]
+[ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="8_m6tib"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
+size = Vector2(197, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
+size = Vector2(573, 42)
+
+[node name="DeskCloseUp" type="Node2D" unique_id=401932765]
+script = ExtResource("1_hxauv")
+
+[node name="DeskCloseUpBackground" type="Sprite2D" parent="." unique_id=58382667]
+position = Vector2(960, 540)
+texture = ExtResource("1_mltjd")
+
+[node name="DrawerSmall" type="Area2D" parent="." unique_id=1163465268]
+script = ExtResource("3_m6tib")
+
+[node name="FrogEscapeDarkDrawerSmallOpen_2x" type="Sprite2D" parent="DrawerSmall" unique_id=180104701]
+visible = false
+position = Vector2(538.00006, 794)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("2_i5sw8")
+
+[node name="FrogEscapeDarkKey_2x" type="Sprite2D" parent="DrawerSmall/FrogEscapeDarkDrawerSmallOpen_2x" unique_id=138197927]
+position = Vector2(53.33313, 61.333252)
+texture = ExtResource("4_a83ub")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DrawerSmall" unique_id=890768593]
+position = Vector2(551.5, 760.5)
+shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="DrawerBig" type="Area2D" parent="." unique_id=1852053477]
+script = ExtResource("6_pp2ml")
+
+[node name="FrogEscapeDarkDrawerLargeOpen_2x" type="Sprite2D" parent="DrawerBig" unique_id=2120804873]
+visible = false
+position = Vector2(1026, 743)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("3_a83ub")
+
+[node name="FrogEscapeDarkMap_2x" type="Sprite2D" parent="DrawerBig/FrogEscapeDarkDrawerLargeOpen_2x" unique_id=280741363]
+position = Vector2(-53.333008, -79.99988)
+texture = ExtResource("5_76bbf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DrawerBig" unique_id=1303295125]
+position = Vector2(1021.5, 761)
+shape = SubResource("RectangleShape2D_tnmu5")
+
+[node name="FrogEscapeDarkDesktopOnly_2x" type="Sprite2D" parent="." unique_id=633153550]
+position = Vector2(874, 353.00006)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("4_76bbf")
+
+[node name="LeftButton4" type="TextureButton" parent="." unique_id=1006377808]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("8_m6tib")
+
+[connection signal="pressed" from="LeftButton4" to="." method="_on_left_button_4_pressed"]

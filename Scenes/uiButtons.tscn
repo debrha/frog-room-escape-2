@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cvqtpbmfbpf8k"]
+
+[ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="1_3vfkb"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bo1nx"]
+load_path = "res://.godot/imported/FrogEscapeArrowLeft@2x.png-d9f817f5c79ca6216e0f10b9fc451ef8.ctex"
+
+[node name="UI" type="CanvasGroup" unique_id=1264081169]
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1702727525]
+offset_left = 1683.0
+offset_top = 517.0
+offset_right = 1723.0
+offset_bottom = 557.0
+
+[node name="Sprite2D" type="Sprite2D" parent="TextureButton" unique_id=345065362]
+texture = ExtResource("1_3vfkb")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=1490391135]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sprite2D" type="Sprite2D" parent="TextureButton2" unique_id=1164639873]
+position = Vector2(94, 516)
+texture = SubResource("CompressedTexture2D_bo1nx")
