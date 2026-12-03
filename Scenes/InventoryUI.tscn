@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cf56marrlwhik"]
 
 [ext_resource type="Script" uid="uid://dh2eqe6u6aaej" path="res://Scripts/inventoryUI.gd" id="1_2xnty"]
-[ext_resource type="Texture2D" uid="uid://cjuj1dopwu11e" path="res://Resources/Art/InventoryShadow3.png" id="2_ut0it"]
+[ext_resource type="PackedScene" uid="uid://c8x1atlpr5ujc" path="res://Scenes/inventory_ui_slot.tscn" id="2_2xnty"]
 
 [node name="InventoryUI" type="CanvasLayer" unique_id=1405911526]
 script = ExtResource("1_2xnty")
@@ -13,83 +13,23 @@ offset_top = 4.0
 offset_right = 1925.0
 offset_bottom = 1084.0
 
-[node name="ColorRect" type="ColorRect" parent="GridContainer" unique_id=234023716]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot1" parent="GridContainer" unique_id=2077711978 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D1" type="Sprite2D" parent="GridContainer/ColorRect" unique_id=597353998]
-position = Vector2(91, 91)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect2" type="ColorRect" parent="GridContainer" unique_id=1386446553]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot2" parent="GridContainer" unique_id=896708951 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D2" type="Sprite2D" parent="GridContainer/ColorRect2" unique_id=1741001238]
-position = Vector2(90.99988, 85.99997)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect3" type="ColorRect" parent="GridContainer" unique_id=601963953]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot3" parent="GridContainer" unique_id=108535906 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D3" type="Sprite2D" parent="GridContainer" unique_id=881007773]
-position = Vector2(91, 389)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect4" type="ColorRect" parent="GridContainer" unique_id=49911283]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot4" parent="GridContainer" unique_id=1363747882 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D4" type="Sprite2D" parent="GridContainer/ColorRect4" unique_id=1107267809]
-position = Vector2(90.99988, 76)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect5" type="ColorRect" parent="GridContainer" unique_id=1371929044]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot5" parent="GridContainer" unique_id=1881181735 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D5" type="Sprite2D" parent="GridContainer/ColorRect5" unique_id=1581659093]
-position = Vector2(91, 70.99994)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect6" type="ColorRect" parent="GridContainer" unique_id=1400974451]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot6" parent="GridContainer" unique_id=1722210748 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
 
-[node name="Sprite2D6" type="Sprite2D" parent="GridContainer/ColorRect6" unique_id=259880316]
-position = Vector2(91.00012, 65.99994)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="ColorRect7" type="ColorRect" parent="GridContainer" unique_id=2135048956]
-custom_minimum_size = Vector2(150, 150)
+[node name="InventoryUISlot7" parent="GridContainer" unique_id=64132733 instance=ExtResource("2_2xnty")]
 layout_mode = 2
-color = Color(1, 0, 1, 0)
-
-[node name="Sprite2D7" type="Sprite2D" parent="GridContainer/ColorRect7" unique_id=1783363672]
-position = Vector2(91, 59)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("2_ut0it")
-
-[node name="Panel" type="Panel" parent="." unique_id=981582308]
-visible = false
-offset_left = 1740.0
-offset_top = -2.9999924
-offset_right = 1928.0
-offset_bottom = 1085.0
-
-[node name="InventoryButton" type="Button" parent="." unique_id=1776411175]
-offset_right = 8.0
-offset_bottom = 8.0
