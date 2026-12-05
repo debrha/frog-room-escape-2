@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="FrogRoomEscape2"
-run/main_scene="uid://mgg6acxntcmu"
+run/main_scene="uid://ctqc23j80hcip"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

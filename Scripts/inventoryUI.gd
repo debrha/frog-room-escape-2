@@ -7,7 +7,7 @@ extends Control
 
 func _ready() -> void:
 	inventory.inventory_changed.connect(_refresh)
-	_refresh()
+	#_refresh()
 	
 func _refresh() -> void:
 	# Clear existing UI slots
@@ -16,6 +16,6 @@ func _refresh() -> void:
 		
 	# Rebuild from data
 	for slot in inventory.slots:
-		var ui_slot: InventoryUISlot = slot_scene.instantiate()
+		#var ui_slot: InventoryUISlot = slot_scene.instantiate()
 		ui_slot.set_slot_data(slot)
 		grid.add_child(ui_slot)

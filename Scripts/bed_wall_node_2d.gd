@@ -1,12 +1,9 @@
 extends Node2D
 
-
-
-
 func _on_right_button_pressed():
-	get_tree().change_scene_to_file("res://Scenes/desk_wall_node_2d.tscn")
-
-
+	get_tree().root.get_node("SceneManager").switch_scene("desk")
+	#get_tree().change_scene_to_file("res://Scenes/desk_wall_node_2d.tscn")
 
 func _on_left_button_pressed():
-	get_tree().change_scene_to_file("res://Scenes/door_wall_node_2d.tscn")
+	get_tree().root.get_node("SceneManager").switch_scene("door")
+	#get_tree().change_scene_to_file("res://Scenes/door_wall_node_2d.tscn")

@@ -1,0 +1,38 @@
+extends Node
+
+var scenes = {}
+var current_scene: Node
+   
+const SCENE_PATHS = {
+	"bed": "res://Scenes/bed_wall_node_2d.tscn",
+	"door": "res://Scenes/door_wall_node_2d.tscn",
+	"fire": "res://Scenes/fire_wall_node_2d.tscn",
+	"desk": "res://Scenes/desk_wall_node_2d.tscn"
+}
+
+func _ready():
+	for scene_name in SCENE_PATHS:
+		print("Loading scene ", scene_name)
+		var packed_scene = load(SCENE_PATHS[scene_name])
+		var instance = packed_scene.instantiate()
+
+		add_child(instance)
+
+		instance.hide()
+		instance.process_mode = Node.PROCESS_MODE_DISABLED
+
+		scenes[scene_name] = instance
+
+	switch_scene("bed")
+
+
+func switch_scene(scene_name: String):
+	print("Switching to ", scene_name)
+	if current_scene:
+		current_scene.hide()
+		current_scene.process_mode = Node.PROCESS_MODE_DISABLED
+
+	current_scene = scenes[scene_name]
+
+	current_scene.show()
+	current_scene.process_mode = Node.PROCESS_MODE_INHERIT
