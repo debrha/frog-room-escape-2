@@ -1,35 +1,50 @@
 [gd_scene format=3 uid="uid://cf56marrlwhik"]
 
-[ext_resource type="Script" uid="uid://dh2eqe6u6aaej" path="res://Scripts/inventoryUI.gd" id="1_2xnty"]
+[ext_resource type="Script" uid="uid://cu44l5ne0r2jb" path="res://Scenes/inventory3.gd" id="1_2xnty"]
 [ext_resource type="PackedScene" uid="uid://c8x1atlpr5ujc" path="res://Scenes/inventory_ui_slot.tscn" id="2_2xnty"]
 
-[node name="InventoryUI" type="CanvasLayer" unique_id=1405911526]
+[node name="InventoryUI" type="CanvasLayer" unique_id=844820876]
 script = ExtResource("1_2xnty")
+inventory_slots = [null, null, null, null, null, null, null]
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=2000817429]
-custom_maximum_size = Vector2(200, 1100)
+custom_maximum_size = Vector2(180, 1100)
 offset_left = 1745.0
-offset_top = 4.0
+offset_top = 22.0
 offset_right = 1925.0
-offset_bottom = 1084.0
+offset_bottom = 1122.0
 
 [node name="InventoryUISlot1" parent="GridContainer" unique_id=2077711978 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot2" parent="GridContainer" unique_id=896708951 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot3" parent="GridContainer" unique_id=108535906 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot4" parent="GridContainer" unique_id=1363747882 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot5" parent="GridContainer" unique_id=1881181735 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot6" parent="GridContainer" unique_id=1722210748 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)
 
 [node name="InventoryUISlot7" parent="GridContainer" unique_id=64132733 instance=ExtResource("2_2xnty")]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.85, 0.85)

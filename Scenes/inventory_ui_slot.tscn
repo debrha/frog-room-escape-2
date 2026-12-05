@@ -1,22 +1,13 @@
 [gd_scene format=3 uid="uid://c8x1atlpr5ujc"]
 
-[ext_resource type="Script" uid="uid://d0mrqvfocpftn" path="res://inventory_ui_slot.gd" id="1_nf884"]
 [ext_resource type="Texture2D" uid="uid://cjuj1dopwu11e" path="res://Resources/Art/InventoryShadow3.png" id="2_cwow1"]
 
 [node name="InventoryUISlot" type="PanelContainer" unique_id=2077711978]
-script = ExtResource("1_nf884")
 
-[node name="Sprite2D" type="TextureRect" parent="." unique_id=942908112]
+[node name="InventoryBox" type="TextureRect" parent="." unique_id=1615805334]
 layout_mode = 2
 texture = ExtResource("2_cwow1")
-
-[node name="InventoryBox" type="TextureRect" parent="." unique_id=1838679378]
-visible = false
-layout_mode = 2
-texture = ExtResource("2_cwow1")
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=422866460]
-layout_mode = 2
+stretch_mode = 3
 
 [node name="Label" type="Label" parent="." unique_id=1215776431]
 layout_mode = 2
