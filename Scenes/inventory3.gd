@@ -22,11 +22,11 @@ func add_item(item_name: String):
 	var item:Item = load("res://" + item_name + ".tres")
 	print("Added ", item.name)
 	var num_items = inventory_items.size()
-	var slot_offset = (num_items - 1) * 150
+	var slot_offset = (num_items - 1) * 125
 	var scarf_sprite = Sprite2D.new()
 	scarf_sprite.texture = item.icon
 	scarf_sprite.position = Vector2i(1820, 100 + slot_offset)
-	var s = 0.06
+	var s = 0.5
 	scarf_sprite.scale = Vector2(s, s)
 	add_child(scarf_sprite)
 	# Your inventory logic here
@@ -37,3 +37,5 @@ func update_inventory_display():
 		var item_name = inventory_items[i]
 		print("Slot ", i, " now has: ", item_name)
 		# Update the slot's texture or text here
+		
+		

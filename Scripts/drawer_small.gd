@@ -1,8 +1,36 @@
 extends Area2D
 
 
+
+enum ItemState { CLOSED, OPEN, EMPTY_OPEN, EMPTY_CLOSED }
+
+var state = ItemState.CLOSED
+
+var open:Sprite2D
+var key:Sprite2D
+
+func _ready() -> void:
+	open = get_node("FrogEscapeDarkDrawerSmallOpen_2x") as Sprite2D
+	key = get_node("FrogEscapeDarkKey_2x") as Sprite2D
+	
 func _input_event(_viewport, event, _shape_idx):
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		var sprite = get_node("FrogEscapeDarkDrawerSmallOpen_2x") as Sprite2D
-		if sprite:
-			sprite.visible = !sprite.visible  # Toggle visibility
+		if state == ItemState.CLOSED:
+			open.visible = true
+			key.visible = true
+			state = ItemState.OPEN
+		elif state == ItemState.OPEN:
+			#add key to inventory
+			InventoryUi.add_item("key")
+			open.visible = true
+			key.visible = false
+			state = ItemState.EMPTY_OPEN
+		elif state == ItemState.EMPTY_OPEN:
+			open.visible = false
+			key.visible = false
+			state = ItemState.EMPTY_CLOSED
+		elif ItemState.EMPTY_CLOSED:
+			open.visible = true
+			key.visible = false
+			state = ItemState.EMPTY_OPEN
+			

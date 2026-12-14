@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://e7arj4iah8fr"]
+
+[ext_resource type="Script" uid="uid://biqdbqy0qim8b" path="res://Scripts/item.gd" id="1_om6nj"]
+[ext_resource type="Texture2D" uid="uid://bga8olwmp3jwc" path="res://Resources/Art/firewood.png" id="1_uhawm"]
+
+[resource]
+script = ExtResource("1_om6nj")
+name = "Firewood"
+icon = ExtResource("1_uhawm")
+item_type = 2
+metadata/_custom_type_script = "uid://biqdbqy0qim8b"

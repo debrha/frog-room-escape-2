@@ -9,12 +9,16 @@
 [ext_resource type="Texture2D" uid="uid://bnuteji0mwnok" path="res://Resources/Art/FrogEscapeDarkLit Fireplace@2x.png" id="7_h6sxt"]
 [ext_resource type="Script" uid="uid://c2wf2th1t4hs4" path="res://Scripts/fire.gd" id="7_rw1ao"]
 [ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
+[ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(216, 279)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
-size = Vector2(87, 307)
+size = Vector2(87, 626)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bpa3v"]
+size = Vector2(96, 102)
 
 [node name="FireWallNode2D" type="Node2D" unique_id=884742382]
 script = ExtResource("1_n6d1y")
@@ -51,7 +55,7 @@ scale = Vector2(0.375, 0.375)
 texture = ExtResource("4_h6sxt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Scarf" unique_id=2064164283]
-position = Vector2(1539.5, 302.5)
+position = Vector2(1539.5, 462)
 shape = SubResource("RectangleShape2D_tnmu5")
 
 [node name="RightButton3" type="TextureButton" parent="." unique_id=1338782816]
@@ -67,6 +71,13 @@ offset_top = 475.0
 offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("5_h6sxt")
+
+[node name="Matches" type="Area2D" parent="." unique_id=1886498860]
+script = ExtResource("10_l1fjy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Matches" unique_id=1816489917]
+position = Vector2(766, 277)
+shape = SubResource("RectangleShape2D_bpa3v")
 
 [connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
 [connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]

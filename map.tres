@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://6ivr13jan06r"]
+
+[ext_resource type="Texture2D" uid="uid://br1e6gp47i2ys" path="res://Resources/Art/MapSmall.png" id="1_dobfw"]
+[ext_resource type="Script" uid="uid://biqdbqy0qim8b" path="res://Scripts/item.gd" id="1_l44ik"]
+
+[resource]
+script = ExtResource("1_l44ik")
+id = "Map"
+name = "Map"
+description = "Map"
+icon = ExtResource("1_dobfw")
+item_type = 4
+metadata/_custom_type_script = "uid://biqdbqy0qim8b"

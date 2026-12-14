@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://7uk6yi1j0k42"]
+
+[ext_resource type="Texture2D" uid="uid://dhn5qm0hq27g0" path="res://Resources/Art/KeySmall@0.75x.png" id="1_3qx4b"]
+[ext_resource type="Script" uid="uid://biqdbqy0qim8b" path="res://Scripts/item.gd" id="1_vaatp"]
+
+[resource]
+script = ExtResource("1_vaatp")
+name = "Key"
+icon = ExtResource("1_3qx4b")
+item_type = 2
+metadata/_custom_type_script = "uid://biqdbqy0qim8b"

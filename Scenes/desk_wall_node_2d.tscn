@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://bs002avj7wghk" path="res://Resources/Art/FrogEscapeCurtainClosed@2x.png" id="7_iw42r"]
 [ext_resource type="Texture2D" uid="uid://b2jj84qf3i8p7" path="res://Resources/Art/WindowWithCurtain.png" id="10_kutoq"]
 [ext_resource type="Script" uid="uid://baoo8upkc50t4" path="res://Scripts/desk_clickable.gd" id="12_iw42r"]
+[ext_resource type="Texture2D" uid="uid://b3upcpiuyj31k" path="res://Resources/Art/TeaTowelFront.png" id="16_hcb21"]
+[ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_l210q"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_iw42r"]
 
@@ -125,6 +127,14 @@ script = ExtResource("12_iw42r")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeskClickable" unique_id=1419186334]
 position = Vector2(1229.5, 445.5)
 shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="TeaTowelFront" type="Sprite2D" parent="." unique_id=2131553328]
+position = Vector2(1584, 504)
+texture = ExtResource("16_hcb21")
+
+[node name="Teapot" type="Sprite2D" parent="." unique_id=53276008]
+position = Vector2(1547, 341)
+texture = ExtResource("16_l210q")
 
 [connection signal="pressed" from="RightButton1" to="." method="_on_right_button_1_pressed"]
 [connection signal="pressed" from="LeftButton1" to="." method="_on_left_button_1_pressed"]

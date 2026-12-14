@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://bpweugtbc453h"]
+
+[ext_resource type="Texture2D" uid="uid://ppl3ls0hgxag" path="res://Resources/Art/MatchLit1.png" id="1_esde4"]
+[ext_resource type="Script" uid="uid://biqdbqy0qim8b" path="res://Scripts/item.gd" id="1_r10et"]
+
+[resource]
+script = ExtResource("1_r10et")
+name = "Match"
+icon = ExtResource("1_esde4")
+item_type = 2
+metadata/_custom_type_script = "uid://biqdbqy0qim8b"
