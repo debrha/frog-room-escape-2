@@ -13,12 +13,17 @@
 [ext_resource type="Texture2D" uid="uid://bv8d8n101g5xj" path="res://Resources/Art/Letter.png" id="10_yrwpb"]
 [ext_resource type="Texture2D" uid="uid://80bql07mqbi3" path="res://Resources/Art/TeaTowel.png" id="12_i7gu1"]
 [ext_resource type="Texture2D" uid="uid://crsax6knt0bm4" path="res://Resources/Art/TeapotTop.png" id="13_7pe6w"]
+[ext_resource type="Script" uid="uid://12l5pg34yl4c" path="res://Scripts/teapot_top.gd" id="14_7pe6w"]
+[ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="16_f6mfe"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
-size = Vector2(197, 49)
+size = Vector2(222, 78)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
-size = Vector2(573, 42)
+size = Vector2(573, 83)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
+radius = 142.01408
 
 [node name="DeskCloseUp" type="Node2D" unique_id=401932765]
 script = ExtResource("1_hxauv")
@@ -43,7 +48,7 @@ scale = Vector2(0.375, 0.375)
 texture = ExtResource("4_a83ub")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DrawerSmall" unique_id=890768593]
-position = Vector2(551.5, 760.5)
+position = Vector2(554, 759)
 shape = SubResource("RectangleShape2D_j6pv1")
 
 [node name="DrawerBig" type="Area2D" parent="." unique_id=1852053477]
@@ -55,6 +60,11 @@ position = Vector2(1026, 743)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("3_a83ub")
 
+[node name="LetterArt" type="Sprite2D" parent="DrawerBig" unique_id=1036626675]
+visible = false
+position = Vector2(1026, 714.5)
+texture = ExtResource("10_yrwpb")
+
 [node name="FrogEscapeDarkMap_2x" type="Sprite2D" parent="DrawerBig" unique_id=280741363]
 visible = false
 position = Vector2(1006.0001, 713.00006)
@@ -62,7 +72,7 @@ scale = Vector2(0.375, 0.375)
 texture = ExtResource("5_76bbf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DrawerBig" unique_id=1303295125]
-position = Vector2(1021.5, 761)
+position = Vector2(1021.5, 759.5)
 shape = SubResource("RectangleShape2D_tnmu5")
 
 [node name="FrogEscapeDarkDesktopOnly_2x" type="Sprite2D" parent="." unique_id=633153550]
@@ -70,9 +80,24 @@ position = Vector2(874, 353.00006)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("4_76bbf")
 
-[node name="Letter" type="Sprite2D" parent="." unique_id=1036626675]
-position = Vector2(589, 512)
-texture = ExtResource("10_yrwpb")
+[node name="TeaTowel" type="Sprite2D" parent="." unique_id=1099360274]
+position = Vector2(1458, 517)
+texture = ExtResource("12_i7gu1")
+
+[node name="TeapotTop" type="Area2D" parent="." unique_id=964310030]
+script = ExtResource("14_7pe6w")
+
+[node name="TeapotTopArt" type="Sprite2D" parent="TeapotTop" unique_id=1140917253]
+position = Vector2(1412, 475)
+texture = ExtResource("13_7pe6w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TeapotTop" unique_id=2002716374]
+position = Vector2(1427, 475)
+shape = SubResource("CircleShape2D_j6pv1")
+
+[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=1717998442]
+position = Vector2(960, 540)
+texture = ExtResource("16_f6mfe")
 
 [node name="LeftButton4" type="TextureButton" parent="." unique_id=1006377808]
 offset_left = 36.0
@@ -80,13 +105,5 @@ offset_top = 475.0
 offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("8_m6tib")
-
-[node name="TeaTowel" type="Sprite2D" parent="." unique_id=1099360274]
-position = Vector2(1458, 517)
-texture = ExtResource("12_i7gu1")
-
-[node name="TeapotTop" type="Sprite2D" parent="." unique_id=1140917253]
-position = Vector2(1412, 475)
-texture = ExtResource("13_7pe6w")
 
 [connection signal="pressed" from="LeftButton4" to="." method="_on_left_button_4_pressed"]

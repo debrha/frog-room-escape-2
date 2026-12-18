@@ -25,7 +25,7 @@ func add_item(item_name: String):
 	var slot_offset = (num_items - 1) * 125
 	var scarf_sprite = Sprite2D.new()
 	scarf_sprite.texture = item.icon
-	scarf_sprite.position = Vector2i(1820, 100 + slot_offset)
+	scarf_sprite.position = Vector2i(1824, 100 + slot_offset)
 	var s = 0.5
 	scarf_sprite.scale = Vector2(s, s)
 	add_child(scarf_sprite)

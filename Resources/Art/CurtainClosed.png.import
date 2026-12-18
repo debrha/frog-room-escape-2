@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ghypbfna0rn4"
-path="res://.godot/imported/InventoryShadow.png-bc3ae96bc2d0142034e7a758d189d59a.ctex"
+uid="uid://g6b1mxctqkwe"
+path="res://.godot/imported/CurtainClosed.png-1c9ace9101e229bb1ebed250417dd3e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Art/InventoryShadow.png"
-dest_files=["res://.godot/imported/InventoryShadow.png-bc3ae96bc2d0142034e7a758d189d59a.ctex"]
+source_file="res://Resources/Art/CurtainClosed.png"
+dest_files=["res://.godot/imported/CurtainClosed.png-1c9ace9101e229bb1ebed250417dd3e7.ctex"]
 
 [params]
 

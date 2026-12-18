@@ -7,30 +7,30 @@ enum ItemState { CLOSED, OPEN, EMPTY_OPEN, EMPTY_CLOSED }
 var state = ItemState.CLOSED
 
 var open:Sprite2D
-var map:Sprite2D
+var letter:Sprite2D
 
 func _ready() -> void:
 	open = get_node("FrogEscapeDarkDrawerLargeOpen_2x") as Sprite2D
-	map = get_node("FrogEscapeDarkMap_2x") as Sprite2D
+	letter = get_node("LetterArt") as Sprite2D
 	
 func _input_event(_viewport, event, _shape_idx):
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		if state == ItemState.CLOSED:
 			open.visible = true
-			map.visible = true
+			letter.visible = true
 			state = ItemState.OPEN
 		elif state == ItemState.OPEN:
 			#add key to inventory
-			InventoryUi.add_item("map")
+			InventoryUi.add_item("letter")
 			open.visible = true
-			map.visible = false
+			letter.visible = false
 			state = ItemState.EMPTY_OPEN
 		elif state == ItemState.EMPTY_OPEN:
 			open.visible = false
-			map.visible = false
+			letter.visible = false
 			state = ItemState.EMPTY_CLOSED
 		elif ItemState.EMPTY_CLOSED:
 			open.visible = true
-			map.visible = false
+			letter.visible = false
 			state = ItemState.EMPTY_OPEN
 			

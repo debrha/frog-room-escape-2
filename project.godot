@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 InventoryUi="*uid://cf56marrlwhik"
+GameManager="*uid://cpxcs33c6pmkb"
 
 [display]
 

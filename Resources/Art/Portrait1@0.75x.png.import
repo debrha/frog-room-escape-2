@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://do6t87u8mmuy4"
-path="res://.godot/imported/InventoryBox_1.png-96384c8b760cf890f2a01a6a4f934f1e.ctex"
+uid="uid://cft6hbjcmfctk"
+path="res://.godot/imported/Portrait1@0.75x.png-4fbe2e4ab1ba3113e1cb94ea665ec66b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Art/InventoryBox_1.png"
-dest_files=["res://.godot/imported/InventoryBox_1.png-96384c8b760cf890f2a01a6a4f934f1e.ctex"]
+source_file="res://Resources/Art/Portrait1@0.75x.png"
+dest_files=["res://.godot/imported/Portrait1@0.75x.png-4fbe2e4ab1ba3113e1cb94ea665ec66b.ctex"]
 
 [params]
 

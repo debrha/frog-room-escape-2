@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bkabonl8mwj25"]
 
 [ext_resource type="Script" uid="uid://c867mac2iqqm2" path="res://Scripts/door_wall_node_2d.gd" id="1_wdnkk"]
-[ext_resource type="Texture2D" uid="uid://dofgq6ic5a0bb" path="res://Resources/Art/WallDoor.png" id="2_166kf"]
+[ext_resource type="Texture2D" uid="uid://bvumn54fjuoxb" path="res://Resources/Art/WallDoor@0.75x.png" id="2_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://krcmmomqehb7" path="res://Resources/Art/FrogDarkWallDoor.png" id="2_qh2x0"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="3_ivc75"]
 [ext_resource type="Texture2D" uid="uid://btc6ihg4io8fl" path="res://Resources/Art/FrogEscapeDoorClosed@0.75x.png" id="4_bhei8"]
@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://cqu8chal3b3mm" path="res://Scripts/staff.gd" id="11_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://hv1xdaee6k42" path="res://Resources/Art/LanternLit@0.75x.png" id="12_telmn"]
 [ext_resource type="Texture2D" uid="uid://bjc55hp1c8h2a" path="res://Resources/Art/STaff.png" id="13_f0k5n"]
+[ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="15_t3hhw"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 137.05838
@@ -29,7 +30,7 @@ script = ExtResource("1_wdnkk")
 
 [node name="DoorWallLight" type="Sprite2D" parent="." unique_id=2029430206]
 position = Vector2(960, 540)
-texture = ExtResource("2_166kf")
+texture = ExtResource("2_f0k5n")
 
 [node name="DoorWallDark" type="Sprite2D" parent="." unique_id=635772494]
 visible = false
@@ -84,6 +85,10 @@ texture = ExtResource("13_f0k5n")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Staff" unique_id=841625493]
 position = Vector2(539, 587)
 shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=2027608071]
+position = Vector2(960, 540)
+texture = ExtResource("15_t3hhw")
 
 [node name="RightButton2" type="TextureButton" parent="." unique_id=1992166625]
 offset_left = 1547.0

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://87hcxb02c6b3"]
+
+[ext_resource type="Script" uid="uid://biqdbqy0qim8b" path="res://Scripts/item.gd" id="1_ff0ph"]
+[ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="1_hr52q"]
+
+[resource]
+script = ExtResource("1_ff0ph")
+id = "Teapot"
+name = "Teapot"
+icon = ExtResource("1_hr52q")
+metadata/_custom_type_script = "uid://biqdbqy0qim8b"

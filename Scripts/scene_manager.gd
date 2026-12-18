@@ -37,3 +37,4 @@ func switch_scene(scene_name: String):
 
 	current_scene.show()
 	current_scene.process_mode = Node.PROCESS_MODE_INHERIT
+	

@@ -1,25 +1,38 @@
 [gd_scene format=3 uid="uid://mgg6acxntcmu"]
 
 [ext_resource type="Script" uid="uid://m14wjlo8mfv" path="res://Scripts/bed_wall_node_2d.gd" id="1_rxjtg"]
-[ext_resource type="Texture2D" uid="uid://wni24t5gtkg0" path="res://Resources/Art/FrogEscapeWallBed@2x.png" id="1_ttc52"]
 [ext_resource type="Texture2D" uid="uid://bsf1kef1f5lwv" path="res://Resources/Art/FrogDarkWallBed@0.75x.png" id="2_bp0sp"]
+[ext_resource type="Texture2D" uid="uid://dyiai7boqgdtg" path="res://Resources/Art/WallBed@0.75x.png" id="2_tvwme"]
 [ext_resource type="PackedScene" uid="uid://cvqtpbmfbpf8k" path="res://Scenes/uiButtons.tscn" id="3_bp0sp"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="5_h6su8"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="6_5ts6n"]
 [ext_resource type="Texture2D" uid="uid://bo6kyh1gkfr2c" path="res://Resources/Art/FrogEscapeBasketClosed@2x.png" id="7_h6su8"]
 [ext_resource type="Script" uid="uid://cql6ixsii2gsg" path="res://Scripts/basket.gd" id="7_u8088"]
 [ext_resource type="Texture2D" uid="uid://u0dmrt206a2k" path="res://Resources/Art/FrogEscapeBasketOpen@2x.png" id="8_4f2j3"]
+[ext_resource type="Script" uid="uid://skqnkullfw6r" path="res://Scenes/wall_art_node.gd" id="9_tvwme"]
 [ext_resource type="Texture2D" uid="uid://cmclnmbgprlju" path="res://Resources/Art/BasketEmpty@0.75x.png" id="10_4f2j3"]
+[ext_resource type="Texture2D" uid="uid://cft6hbjcmfctk" path="res://Resources/Art/Portrait1@0.75x.png" id="11_83h6l"]
+[ext_resource type="Script" uid="uid://c8l8gxqt2x3n8" path="res://Scenes/wall_art_2.gd" id="11_u1mqw"]
+[ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_ufar0"]
+[ext_resource type="Script" uid="uid://btlxrm6sdblq6" path="res://Scenes/wall_art_3.gd" id="12_83h6l"]
+[ext_resource type="Texture2D" uid="uid://cck1gcqhx6fwd" path="res://Resources/Art/Portrait2@0.75x.png" id="12_u1mqw"]
+[ext_resource type="Texture2D" uid="uid://dg2uq2odhaaov" path="res://Resources/Art/WallArt@0.75x.png" id="13_dkrlx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(433, 270)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
+size = Vector2(446, 237)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
+radius = 124.486946
 
 [node name="BedWallNode2D" type="Node2D" unique_id=670338641]
 script = ExtResource("1_rxjtg")
 
 [node name="BedWallLight" type="Sprite2D" parent="." unique_id=202457910]
-position = Vector2(962.9999, 539)
-texture = ExtResource("1_ttc52")
+position = Vector2(960, 540)
+texture = ExtResource("2_tvwme")
 
 [node name="BedWallDark" type="Sprite2D" parent="." unique_id=568003120]
 visible = false
@@ -28,20 +41,6 @@ texture = ExtResource("2_bp0sp")
 
 [node name="UI" parent="." unique_id=1264081169 instance=ExtResource("3_bp0sp")]
 visible = false
-
-[node name="RightButton" type="TextureButton" parent="." unique_id=1541163325]
-offset_left = 1547.0
-offset_top = 477.0
-offset_right = 1587.0
-offset_bottom = 593.0
-texture_normal = ExtResource("5_h6su8")
-
-[node name="LeftButton" type="TextureButton" parent="." unique_id=1804756836]
-offset_left = 36.0
-offset_top = 475.0
-offset_right = 76.0
-offset_bottom = 591.0
-texture_normal = ExtResource("6_5ts6n")
 
 [node name="Basket" type="Area2D" parent="." unique_id=1259947941]
 script = ExtResource("7_u8088")
@@ -65,6 +64,60 @@ texture = ExtResource("10_4f2j3")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Basket" unique_id=1165277989]
 position = Vector2(1448.5, 870)
 shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="WallArtNode" type="Area2D" parent="." unique_id=772246509]
+position = Vector2(963, 290)
+script = ExtResource("9_tvwme")
+
+[node name="WallArt_0_75x" type="Sprite2D" parent="WallArtNode" unique_id=178031965]
+position = Vector2(7, 4)
+texture = ExtResource("13_dkrlx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallArtNode" unique_id=605793387]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_tnmu5")
+
+[node name="WallArt2" type="Area2D" parent="." unique_id=623082569]
+script = ExtResource("11_u1mqw")
+
+[node name="Portrait1_0_75x" type="Sprite2D" parent="WallArt2" unique_id=1350800616]
+position = Vector2(1440, 184)
+texture = ExtResource("11_83h6l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallArt2" unique_id=1209601645]
+position = Vector2(1439, 184)
+scale = Vector2(1, 0.8)
+shape = SubResource("CircleShape2D_j6pv1")
+
+[node name="WallArt3" type="Area2D" parent="." unique_id=1457919504]
+script = ExtResource("12_83h6l")
+
+[node name="Portrait2_0_75x" type="Sprite2D" parent="WallArt3" unique_id=1029802828]
+position = Vector2(1439, 398)
+texture = ExtResource("12_u1mqw")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="WallArt3" unique_id=1195008042]
+position = Vector2(1439, 398)
+scale = Vector2(1, 0.8)
+shape = SubResource("CircleShape2D_j6pv1")
+
+[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=1962418240]
+position = Vector2(963, 540)
+texture = ExtResource("11_ufar0")
+
+[node name="RightButton" type="TextureButton" parent="." unique_id=1541163325]
+offset_left = 1547.0
+offset_top = 477.0
+offset_right = 1587.0
+offset_bottom = 593.0
+texture_normal = ExtResource("5_h6su8")
+
+[node name="LeftButton" type="TextureButton" parent="." unique_id=1804756836]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("6_5ts6n")
 
 [connection signal="pressed" from="RightButton" to="." method="_on_right_button_pressed"]
 [connection signal="pressed" from="LeftButton" to="." method="_on_left_button_pressed"]

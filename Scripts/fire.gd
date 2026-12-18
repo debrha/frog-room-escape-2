@@ -7,3 +7,5 @@ func _input_event(_viewport, event, _shape_idx):
 		var sprite = get_node("FrogEscapeDarkLitFireplace_2x") as Sprite2D
 		if sprite:
 			sprite.visible = !sprite.visible  # Toggle visibility
+		GameManager.object_fire_clicked.emit()
+		print("fire signal sent")

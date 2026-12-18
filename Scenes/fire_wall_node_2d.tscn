@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c4why1ve1sgmr"]
 
 [ext_resource type="Script" uid="uid://chj25y1qef0jv" path="res://Scripts/fire_wall_node_2d.gd" id="1_n6d1y"]
-[ext_resource type="Texture2D" uid="uid://b6kk6egffcxkm" path="res://Resources/Art/WallFire.png" id="2_7pali"]
 [ext_resource type="Texture2D" uid="uid://dqol5jxa7tiuq" path="res://Resources/Art/FrogDarkWallFire.png" id="2_c2f58"]
+[ext_resource type="Texture2D" uid="uid://da84ouhw4ukwl" path="res://Resources/Art/WallFire@0.75x.png" id="2_l1fjy"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="4_4u76b"]
 [ext_resource type="Texture2D" uid="uid://mmamqb413iqo" path="res://Resources/Art/FrogEscapeScarf@2x.png" id="4_h6sxt"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_h6sxt"]
@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://c2wf2th1t4hs4" path="res://Scripts/fire.gd" id="7_rw1ao"]
 [ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
 [ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
+[ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_da3bv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(216, 279)
@@ -25,7 +26,7 @@ script = ExtResource("1_n6d1y")
 
 [node name="FireWallLight" type="Sprite2D" parent="." unique_id=186693020]
 position = Vector2(960, 540)
-texture = ExtResource("2_7pali")
+texture = ExtResource("2_l1fjy")
 
 [node name="FireWallDark" type="Sprite2D" parent="." unique_id=2091251272]
 visible = false
@@ -58,6 +59,17 @@ texture = ExtResource("4_h6sxt")
 position = Vector2(1539.5, 462)
 shape = SubResource("RectangleShape2D_tnmu5")
 
+[node name="Matches" type="Area2D" parent="." unique_id=1886498860]
+script = ExtResource("10_l1fjy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Matches" unique_id=1816489917]
+position = Vector2(766, 277)
+shape = SubResource("RectangleShape2D_bpa3v")
+
+[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=419225875]
+position = Vector2(960, 540)
+texture = ExtResource("11_da3bv")
+
 [node name="RightButton3" type="TextureButton" parent="." unique_id=1338782816]
 offset_left = 1547.0
 offset_top = 477.0
@@ -71,13 +83,6 @@ offset_top = 475.0
 offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("5_h6sxt")
-
-[node name="Matches" type="Area2D" parent="." unique_id=1886498860]
-script = ExtResource("10_l1fjy")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Matches" unique_id=1816489917]
-position = Vector2(766, 277)
-shape = SubResource("RectangleShape2D_bpa3v")
 
 [connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
 [connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]

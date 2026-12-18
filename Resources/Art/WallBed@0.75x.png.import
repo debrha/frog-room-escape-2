@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dr6kr1bim1kkt"
-path="res://.godot/imported/FrogEscapeWallDoor@2x.png-6217b1d92feb9bab0e430787375b18da.ctex"
+uid="uid://dyiai7boqgdtg"
+path="res://.godot/imported/WallBed@0.75x.png-edb78adadaa9b2675a59098d6fa610b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Art/FrogEscapeWallDoor@2x.png"
-dest_files=["res://.godot/imported/FrogEscapeWallDoor@2x.png-6217b1d92feb9bab0e430787375b18da.ctex"]
+source_file="res://Resources/Art/WallBed@0.75x.png"
+dest_files=["res://.godot/imported/WallBed@0.75x.png-edb78adadaa9b2675a59098d6fa610b7.ctex"]
 
 [params]
 

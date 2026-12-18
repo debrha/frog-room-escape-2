@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6kk6egffcxkm"
-path="res://.godot/imported/WallFire.png-37092388108f79de3ca07c9819de9d9c.ctex"
+uid="uid://dg2uq2odhaaov"
+path="res://.godot/imported/WallArt@0.75x.png-164cc6d12873c280106d73a4bb72b0fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Art/WallFire.png"
-dest_files=["res://.godot/imported/WallFire.png-37092388108f79de3ca07c9819de9d9c.ctex"]
+source_file="res://Resources/Art/WallArt@0.75x.png"
+dest_files=["res://.godot/imported/WallArt@0.75x.png-164cc6d12873c280106d73a4bb72b0fd.ctex"]
 
 [params]
 
