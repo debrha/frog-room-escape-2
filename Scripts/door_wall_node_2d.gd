@@ -2,6 +2,7 @@ extends Node2D
 
 func _ready():
 	GameManager.object_fire_clicked.connect(_on_object_fire_clicked)
+	GameManager.object_fire_clicked.connect(_on_object_window_clicked)
 
 func _on_right_button_2_pressed() -> void:
 	#get_tree().change_scene_to_packed(SceneManager.BED_SCENE)
@@ -13,4 +14,8 @@ func _on_left_button_2_pressed() -> void:
 
 func _on_object_fire_clicked():
 	$DarkRoomOverlay.visible = false
-	print("The room is brighter")
+	#print("The room is brighter")
+	
+func _on_object_window_clicked():
+	$Firefly2.visible = true
+	print("hi, firefly")

@@ -27,7 +27,7 @@ point_count = 8
 
 [sub_resource type="Curve2D" id="Curve2D_8xtl5"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 572, 455, 18.729721, -44.66318, -18.729721, 44.66318, 506, 592, -31.69645, -51.86692, 31.69645, 51.86692, 503, 742, -90.767105, 7.2037387, 90.767105, -7.2037387, 778, 827, -37.459442, 40.340935, 37.459442, -40.340935, 1066, 674, -59.070656, 70.59664, 59.070656, -70.59664, 1373, 296, -129.6673, 23.051964, 129.6673, -23.051964, 1657, 88, 0, 0, 0, 0, 1971, 166)
+"points": PackedVector2Array(-190.30978, 138.75613, 190.30978, -138.75613, 383, 369, 66.44428, -64.95558, -66.44428, 64.95558, 536, 571, -44.310642, -63.93267, 44.310642, 63.93267, 511, 762, -90.767105, 7.2037387, 90.767105, -7.2037387, 778, 827, -37.459442, 40.340935, 37.459442, -40.340935, 1066, 674, -59.070656, 70.59664, 59.070656, -70.59664, 1373, 296, -129.6673, 23.051964, 129.6673, -23.051964, 1657, 88, 0, 0, 0, 0, 2116, 168)
 }
 point_count = 8
 
@@ -54,27 +54,33 @@ texture = ExtResource("1_vd6dm")
 position = Vector2(-20, 28)
 curve = SubResource("Curve2D_quqh1")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="Firefly/Path2D" unique_id=1951534611]
+[node name="FireflyPathFollow2D" type="PathFollow2D" parent="Firefly/Path2D" unique_id=1951534611]
 position = Vector2(511.2536, 339.57532)
 rotation = 1.5971841
 progress = 733.42065
 script = ExtResource("5_quqh1")
 
-[node name="Sprite2D" type="Sprite2D" parent="Firefly/Path2D/PathFollow2D" unique_id=518831825]
+[node name="FireflyOutside" type="Sprite2D" parent="Firefly/Path2D/FireflyPathFollow2D" unique_id=518831825]
 rotation = 1.9198622
 texture = ExtResource("5_xx0g1")
 
-[node name="Path2DInside" type="Path2D" parent="Firefly" unique_id=1362994454]
-visible = false
+[node name="FireflyInside" type="Control" parent="." unique_id=1505662179]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Path2DInside" type="Path2D" parent="FireflyInside" unique_id=1362994454]
 curve = SubResource("Curve2D_8xtl5")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="Firefly/Path2DInside" unique_id=545027350]
-position = Vector2(572, 455)
-rotation = 2.0439448
+[node name="PathFollow2D" type="PathFollow2D" parent="FireflyInside/Path2DInside" unique_id=545027350]
+visible = false
+position = Vector2(383, 369)
+rotation = -0.6299947
 loop = false
 script = ExtResource("5_hcb21")
 
-[node name="Sprite2D" type="Sprite2D" parent="Firefly/Path2DInside/PathFollow2D" unique_id=695356077]
+[node name="FireflyInside" type="Sprite2D" parent="FireflyInside/Path2DInside/PathFollow2D" unique_id=695356077]
 rotation = 1.6877334
 texture = ExtResource("5_xx0g1")
 
@@ -102,7 +108,6 @@ texture = ExtResource("10_kutoq")
 script = ExtResource("7_4j2kq")
 
 [node name="FrogEscapeCurtainClosed_2x" type="Sprite2D" parent="CurtainClosed" unique_id=1205024841]
-visible = false
 position = Vector2(327, 330)
 texture = ExtResource("12_aisgb")
 

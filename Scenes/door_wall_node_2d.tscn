@@ -14,7 +14,10 @@
 [ext_resource type="Script" uid="uid://cqu8chal3b3mm" path="res://Scripts/staff.gd" id="11_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://hv1xdaee6k42" path="res://Resources/Art/LanternLit@0.75x.png" id="12_telmn"]
 [ext_resource type="Texture2D" uid="uid://bjc55hp1c8h2a" path="res://Resources/Art/STaff.png" id="13_f0k5n"]
+[ext_resource type="Texture2D" uid="uid://be1kwglub55wk" path="res://Resources/Art/Firefly2.png" id="14_imlv0"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="15_t3hhw"]
+[ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="17_ppoal"]
+[ext_resource type="Script" uid="uid://l78iswyywwox" path="res://Scenes/path_follow_2d.gd" id="17_qlp5i"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 137.05838
@@ -24,6 +27,12 @@ radius = 132.63861
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(92, 850)
+
+[sub_resource type="Curve2D" id="Curve2D_qlp5i"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 358, 207, -80.155914, 33.875416, 80.155914, -33.875416, 410, 95, -0.47711855, -84.9271, 0.47711855, 84.9271, 586, 200, 63.456768, -6.67966, -63.456768, 6.67966, 495, 353, 52.00592, -21.470335, -52.00592, 21.470335, 350, 307, 0, 0, 0, 0, 324, 388)
+}
+point_count = 6
 
 [node name="DoorWallNode2D" type="Node2D" unique_id=191478810]
 script = ExtResource("1_wdnkk")
@@ -90,6 +99,13 @@ shape = SubResource("RectangleShape2D_j6pv1")
 position = Vector2(960, 540)
 texture = ExtResource("15_t3hhw")
 
+[node name="Firefly2" type="Sprite2D" parent="." unique_id=367705789]
+visible = false
+position = Vector2(348, 204)
+rotation = -1.0471976
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("14_imlv0")
+
 [node name="RightButton2" type="TextureButton" parent="." unique_id=1992166625]
 offset_left = 1547.0
 offset_top = 477.0
@@ -103,6 +119,26 @@ offset_top = 477.0
 offset_right = 76.0
 offset_bottom = 593.0
 texture_normal = ExtResource("4_wdnkk")
+
+[node name="FireflyLantern" type="Control" parent="." unique_id=2098441143]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Path2D" type="Path2D" parent="FireflyLantern" unique_id=99648471]
+curve = SubResource("Curve2D_qlp5i")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="FireflyLantern/Path2D" unique_id=278882305]
+position = Vector2(353.40533, 182.10403)
+rotation = -1.6322465
+progress = 25.404907
+script = ExtResource("17_qlp5i")
+
+[node name="FireflyLanternSprite" type="Sprite2D" parent="FireflyLantern/Path2D/PathFollow2D" unique_id=207799441]
+rotation = 1.9198622
+texture = ExtResource("17_ppoal")
 
 [connection signal="pressed" from="RightButton2" to="." method="_on_right_button_2_pressed"]
 [connection signal="pressed" from="LeftButton2" to="." method="_on_left_button_2_pressed"]

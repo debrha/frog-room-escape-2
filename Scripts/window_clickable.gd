@@ -9,5 +9,13 @@ func _input_event(_viewport, event, _shape_idx):
 		if sprite and sprite2:
 			sprite.visible = !sprite.visible # Toggle visibility
 			sprite2.visible = !sprite2.visible
+			GameManager.object_window_clicked.emit()
+			print("window signal sent")
 
-		#when window is opened, wait 3 seconds, then turn off first firefly animation, and start second.
+		#Switch to second firefly animation when window opens. Maybe try having this script
+		#emit a signal to GameManager, and then have a script on Firefly pick it up and swap
+		#var node3 = get_node("/root/DeskWallNode2d/Firefly/Path2D") as Path2D
+		#var node4 = get_node("/root/DeskWallNode2d/Firefly/Path2DInside") as Path2D
+		#if node3 and node4:
+			#node3.visible = false
+			#node4.visible = true
