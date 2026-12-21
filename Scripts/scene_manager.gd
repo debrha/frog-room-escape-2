@@ -9,6 +9,7 @@ const SCENE_PATHS = {
 	"fire": "res://Scenes/fire_wall_node_2d.tscn",
 	"desk": "res://Scenes/desk_wall_node_2d.tscn",
 	"desktop": "res://Scenes/desk_close_up.tscn",
+	"chair": "res://Scenes/ChairCloseup.tscn",
 }
 
 func _ready():

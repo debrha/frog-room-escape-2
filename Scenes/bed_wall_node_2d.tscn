@@ -17,6 +17,8 @@
 [ext_resource type="Script" uid="uid://btlxrm6sdblq6" path="res://Scenes/wall_art_3.gd" id="12_83h6l"]
 [ext_resource type="Texture2D" uid="uid://cck1gcqhx6fwd" path="res://Resources/Art/Portrait2@0.75x.png" id="12_u1mqw"]
 [ext_resource type="Texture2D" uid="uid://dg2uq2odhaaov" path="res://Resources/Art/WallArt@0.75x.png" id="13_dkrlx"]
+[ext_resource type="Script" uid="uid://ldku4jrxwia7" path="res://Scripts/bed_click.gd" id="15_rj6u0"]
+[ext_resource type="Texture2D" uid="uid://c3rndhouhqr2b" path="res://Resources/Art/BedMade.png" id="16_5erjr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(433, 270)
@@ -26,6 +28,9 @@ size = Vector2(446, 237)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 124.486946
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bpa3v"]
+size = Vector2(428, 389)
 
 [node name="BedWallNode2D" type="Node2D" unique_id=670338641]
 script = ExtResource("1_rxjtg")
@@ -100,6 +105,18 @@ texture = ExtResource("12_u1mqw")
 position = Vector2(1439, 398)
 scale = Vector2(1, 0.8)
 shape = SubResource("CircleShape2D_j6pv1")
+
+[node name="BedClick" type="Area2D" parent="." unique_id=1835133135]
+script = ExtResource("15_rj6u0")
+
+[node name="BedMade" type="Sprite2D" parent="BedClick" unique_id=1414628702]
+visible = false
+position = Vector2(589, 705)
+texture = ExtResource("16_5erjr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BedClick" unique_id=19669087]
+position = Vector2(372, 768)
+shape = SubResource("RectangleShape2D_bpa3v")
 
 [node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=1962418240]
 position = Vector2(963, 540)

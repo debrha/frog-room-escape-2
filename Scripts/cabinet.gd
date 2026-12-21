@@ -7,3 +7,5 @@ func _input_event(_viewport, event, _shape_idx):
 		var sprite = get_node("CabinetEmptyDark") as Sprite2D
 		if sprite:
 			sprite.visible = !sprite.visible  # Toggle visibility
+			GameManager.object_cabinet_clicked.emit()
+			print("cabinet signal sent")

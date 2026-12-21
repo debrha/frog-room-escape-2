@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c4ylr3ku7eqy1"]
+
+[ext_resource type="Script" uid="uid://b3acbp05ot3fg" path="res://Scripts/chair_closeup.gd" id="1_r2pcu"]
+[ext_resource type="Texture2D" uid="uid://cs5yd4ttvvutv" path="res://Resources/Art/ChairSitCloseup.png" id="2_3klhq"]
+[ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="3_44hr4"]
+
+[node name="ChairCloseup" type="Node2D" unique_id=2048130783]
+script = ExtResource("1_r2pcu")
+
+[node name="ChairBackground" type="Sprite2D" parent="." unique_id=52174628]
+position = Vector2(960, 540)
+texture = ExtResource("2_3klhq")
+
+[node name="LeftButton5" type="TextureButton" parent="." unique_id=1326769906]
+offset_left = 36.0
+offset_top = 475.0
+offset_right = 76.0
+offset_bottom = 591.0
+texture_normal = ExtResource("3_44hr4")

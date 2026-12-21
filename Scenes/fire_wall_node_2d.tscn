@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
 [ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_da3bv"]
+[ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(216, 279)
@@ -20,6 +21,9 @@ size = Vector2(87, 626)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bpa3v"]
 size = Vector2(96, 102)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5agj7"]
+size = Vector2(106.5, 63.5)
 
 [node name="FireWallNode2D" type="Node2D" unique_id=884742382]
 script = ExtResource("1_n6d1y")
@@ -83,6 +87,13 @@ offset_top = 475.0
 offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("5_h6sxt")
+
+[node name="ChairClick" type="Area2D" parent="." unique_id=37223748]
+script = ExtResource("12_j4oy4")
+
+[node name="ChairClickCollisionShape2D" type="CollisionShape2D" parent="ChairClick" unique_id=1786199841]
+position = Vector2(678.75, 701.75)
+shape = SubResource("RectangleShape2D_5agj7")
 
 [connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
 [connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]

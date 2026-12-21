@@ -17,7 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://be1kwglub55wk" path="res://Resources/Art/Firefly2.png" id="14_imlv0"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="15_t3hhw"]
 [ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="17_ppoal"]
-[ext_resource type="Script" uid="uid://l78iswyywwox" path="res://Scenes/path_follow_2d.gd" id="17_qlp5i"]
+[ext_resource type="Script" uid="uid://2uk24g2ke4e2" path="res://Scripts/cabinet_path_follow_2d.gd" id="17_qlp5i"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 137.05838
@@ -121,7 +121,6 @@ offset_bottom = 593.0
 texture_normal = ExtResource("4_wdnkk")
 
 [node name="FireflyLantern" type="Control" parent="." unique_id=2098441143]
-visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -131,9 +130,11 @@ offset_bottom = 40.0
 curve = SubResource("Curve2D_qlp5i")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="FireflyLantern/Path2D" unique_id=278882305]
+visible = false
 position = Vector2(353.40533, 182.10403)
 rotation = -1.6322465
 progress = 25.404907
+loop = false
 script = ExtResource("17_qlp5i")
 
 [node name="FireflyLanternSprite" type="Sprite2D" parent="FireflyLantern/Path2D/PathFollow2D" unique_id=207799441]

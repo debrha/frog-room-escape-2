@@ -17,7 +17,7 @@ func _on_left_button_1_pressed():
 	
 
 func _on_object_clicked():
-	$Teapot.visible = false
+	$TeapotClick/Teapot.visible = false
 
 func _on_object_fire_clicked():
 	$DarkRoomOverlay.visible = false
@@ -26,9 +26,12 @@ func _on_object_fire_clicked():
 func _on_object_window_clicked():
 	var path_follow = $Firefly/Path2D/FireflyPathFollow2D
 	var path_follow2 = $FireflyInside/Path2DInside/PathFollow2D
+	
 	path_follow.loop = false
-	if path_follow.progress >= 3.0:
-		# Start PathFollow2
-		path_follow2.visible = true
+	
+	# Fixed: use dot notation for property access, not space-separated
+	if path_follow.progress_ratio == 1.0:
+		$Firefly/Path2D/FireflyPathFollow2D/FireflyOutside.visible = false
+		$FireflyInside/Path2DInside/PathFollow2D/FireflyInside.visible = true
 		path_follow2.progress = 0.0
 		print("Firefly is in")
