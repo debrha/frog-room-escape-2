@@ -11,7 +11,7 @@ func _on_input_event(_viewport, event, _shape_idx):
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		# Emit the signal with the item's name
 		#object_clicked.emit("scarf")  # Replace "sword" with your item's name
-		InventoryUi.add_item("scarf")
+		InventoryUi.add_item_to_slot("scarf")
 		queue_free()  # Remove the object from the scene (optional)
 
 # Connect the signal to the InventoryUI autoload when the object is added to the scene

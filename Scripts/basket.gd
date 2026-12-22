@@ -21,7 +21,7 @@ func _input_event(_viewport, event, _shape_idx):
 			state = ItemState.OPEN
 		elif state == ItemState.OPEN:
 			#add wood to inventory
-			InventoryUi.add_item("firewood")
+			InventoryUi.add_item_to_slot("firewood")
 			open.visible = false
 			empty.visible = true
 			state = ItemState.EMPTY_OPEN

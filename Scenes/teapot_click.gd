@@ -8,5 +8,5 @@ func _input_event(_viewport, event, _shape_idx):
 		if sprite:
 			sprite.visible = false
 			queue_free()
-			InventoryUi.add_item("teapot")
+			InventoryUi.add_item_to_slot("teapot")
 		GameManager.object_teapot_clicked.emit()

@@ -8,4 +8,4 @@ func _input_event(_viewport, event, _shape_idx):
 		if sprite:
 			sprite.visible = false
 			queue_free()
-			InventoryUi.add_item("staff")
+			InventoryUi.add_item_to_slot("staff")
