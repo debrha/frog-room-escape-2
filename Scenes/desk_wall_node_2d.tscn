@@ -28,7 +28,7 @@ point_count = 8
 
 [sub_resource type="Curve2D" id="Curve2D_8xtl5"]
 _data = {
-"points": PackedVector2Array(-190.30978, 138.75613, 190.30978, -138.75613, 383, 369, 66.44428, -64.95558, -66.44428, 64.95558, 536, 571, -44.310642, -63.93267, 44.310642, 63.93267, 511, 762, -90.767105, 7.2037387, 90.767105, -7.2037387, 778, 827, -37.459442, 40.340935, 37.459442, -40.340935, 1066, 674, -59.070656, 70.59664, 59.070656, -70.59664, 1373, 296, -129.6673, 23.051964, 129.6673, -23.051964, 1657, 88, 0, 0, 0, 0, 2116, 168)
+"points": PackedVector2Array(-190.30978, 138.75613, 190.30978, -138.75613, 383, 369, 66.44428, -64.95558, -66.44428, 64.95558, 585, 555, -44.310642, -63.93267, 44.310642, 63.93267, 550, 776, -90.767105, 7.2037387, 90.767105, -7.2037387, 778, 827, -37.459442, 40.340935, 37.459442, -40.340935, 1066, 674, -59.070656, 70.59664, 59.070656, -70.59664, 1373, 296, -129.6673, 23.051964, 129.6673, -23.051964, 1657, 88, 0, 0, 0, 0, 2116, 168)
 }
 point_count = 8
 
@@ -36,7 +36,7 @@ point_count = 8
 size = Vector2(344, 130)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
-size = Vector2(832, 248)
+size = Vector2(832, 752)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(603, 271)
@@ -80,9 +80,11 @@ curve = SubResource("Curve2D_8xtl5")
 [node name="PathFollow2D" type="PathFollow2D" parent="FireflyInside/Path2DInside" unique_id=545027350]
 position = Vector2(383, 369)
 rotation = -0.6299947
+loop = false
 script = ExtResource("5_hcb21")
 
 [node name="FireflyInside" type="Sprite2D" parent="FireflyInside/Path2DInside/PathFollow2D" unique_id=695356077]
+visible = false
 rotation = 1.6877334
 texture = ExtResource("5_xx0g1")
 
@@ -114,7 +116,7 @@ position = Vector2(327, 330)
 texture = ExtResource("12_aisgb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CurtainClosed" unique_id=862290851]
-position = Vector2(406, 609)
+position = Vector2(406, 357)
 shape = SubResource("RectangleShape2D_tnmu5")
 
 [node name="DeskClickable" type="Area2D" parent="." unique_id=1359416706]
