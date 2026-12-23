@@ -9,3 +9,4 @@ func _input_event(_viewport, event, _shape_idx):
 			sprite.visible = !sprite.visible  # Toggle visibility
 		GameManager.object_fire_clicked.emit()
 		print("fire signal sent")
+		$EngyclickFirewoodBurningSound179862.play()

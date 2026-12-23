@@ -7,3 +7,4 @@ func _input_event(_viewport, event, _shape_idx):
 		var sprite = get_node("BedMade") as Sprite2D
 		if sprite:
 			sprite.visible = !sprite.visible  # Toggle visibility
+		$BlanketSound.play()

@@ -15,3 +15,4 @@ func _input_event(_viewport, event, _shape_idx):
 				2:
 					sprite.rotation_degrees = -1
 			#print("Wall art touched")
+			$"../FrictionSmall".play()

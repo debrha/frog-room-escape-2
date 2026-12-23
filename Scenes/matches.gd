@@ -14,3 +14,4 @@ func _on_input_event(_viewport, event, _shape_idx):
 			InventoryUi.add_item_to_slot("match")
 			has_match = false
 		#queue_free()  # Remove the object from the scene (optional)
+		$FreesoundCommunityMatchLightingCandle81020.play()

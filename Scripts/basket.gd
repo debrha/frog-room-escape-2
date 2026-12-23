@@ -19,18 +19,22 @@ func _input_event(_viewport, event, _shape_idx):
 			closed.visible = false  
 			open.visible = true
 			state = ItemState.OPEN
+			$BasketSound.play()
 		elif state == ItemState.OPEN:
 			#add wood to inventory
 			InventoryUi.add_item_to_slot("firewood")
 			open.visible = false
 			empty.visible = true
 			state = ItemState.EMPTY_OPEN
+			$FreesoundCommunityWoodImpact84721.play()
 		elif state == ItemState.EMPTY_OPEN:
 			empty.visible = false
 			closed.visible = true
 			state = ItemState.EMPTY_CLOSED
+			$BasketSound.play()
 		elif ItemState.EMPTY_CLOSED:
 			closed.visible = false
 			empty.visible = true
 			state = ItemState.EMPTY_OPEN
+			$BasketSound.play()
 			

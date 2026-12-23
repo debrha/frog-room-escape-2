@@ -6,9 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="4_4u76b"]
 [ext_resource type="Texture2D" uid="uid://mmamqb413iqo" path="res://Resources/Art/FrogEscapeScarf@2x.png" id="4_h6sxt"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_h6sxt"]
+[ext_resource type="AudioStream" uid="uid://dxijj4krrh7rp" path="res://Resources/SoundEffects/engyclick-firewood-burning-sound-179862.mp3" id="6_6iaso"]
 [ext_resource type="Texture2D" uid="uid://bnuteji0mwnok" path="res://Resources/Art/FrogEscapeDarkLit Fireplace@2x.png" id="7_h6sxt"]
 [ext_resource type="Script" uid="uid://c2wf2th1t4hs4" path="res://Scripts/fire.gd" id="7_rw1ao"]
 [ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
+[ext_resource type="AudioStream" uid="uid://d2fen0n6x8uao" path="res://Resources/SoundEffects/freesound_community-match-lighting-candle-81020.mp3" id="10_iv85e"]
 [ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_da3bv"]
 [ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
@@ -46,6 +48,10 @@ position = Vector2(1009.00006, 630)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("7_h6sxt")
 
+[node name="EngyclickFirewoodBurningSound179862" type="AudioStreamPlayer" parent="Fire" unique_id=257524618]
+stream = ExtResource("6_6iaso")
+parameters/looping = true
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Fire" unique_id=675444646]
 position = Vector2(962, 720.5)
 shape = SubResource("RectangleShape2D_j6pv1")
@@ -69,6 +75,9 @@ script = ExtResource("10_l1fjy")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Matches" unique_id=1816489917]
 position = Vector2(766, 277)
 shape = SubResource("RectangleShape2D_bpa3v")
+
+[node name="FreesoundCommunityMatchLightingCandle81020" type="AudioStreamPlayer" parent="Matches" unique_id=1556517075]
+stream = ExtResource("10_iv85e")
 
 [node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=419225875]
 position = Vector2(960, 540)

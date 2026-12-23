@@ -9,8 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://bo6kyh1gkfr2c" path="res://Resources/Art/FrogEscapeBasketClosed@2x.png" id="7_h6su8"]
 [ext_resource type="Script" uid="uid://cql6ixsii2gsg" path="res://Scripts/basket.gd" id="7_u8088"]
 [ext_resource type="Texture2D" uid="uid://u0dmrt206a2k" path="res://Resources/Art/FrogEscapeBasketOpen@2x.png" id="8_4f2j3"]
+[ext_resource type="AudioStream" uid="uid://bhv21kyhcs11e" path="res://Resources/SoundEffects/Basket2.mp3" id="9_5erjr"]
 [ext_resource type="Script" uid="uid://skqnkullfw6r" path="res://Scenes/wall_art_node.gd" id="9_tvwme"]
 [ext_resource type="Texture2D" uid="uid://cmclnmbgprlju" path="res://Resources/Art/BasketEmpty@0.75x.png" id="10_4f2j3"]
+[ext_resource type="AudioStream" uid="uid://phduwqfwrckr" path="res://Resources/SoundEffects/freesound_community-wood-impact-84721.mp3" id="10_tvoue"]
 [ext_resource type="Texture2D" uid="uid://cft6hbjcmfctk" path="res://Resources/Art/Portrait1@0.75x.png" id="11_83h6l"]
 [ext_resource type="Script" uid="uid://c8l8gxqt2x3n8" path="res://Scenes/wall_art_2.gd" id="11_u1mqw"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_ufar0"]
@@ -19,6 +21,8 @@
 [ext_resource type="Texture2D" uid="uid://dg2uq2odhaaov" path="res://Resources/Art/WallArt@0.75x.png" id="13_dkrlx"]
 [ext_resource type="Script" uid="uid://ldku4jrxwia7" path="res://Scripts/bed_click.gd" id="15_rj6u0"]
 [ext_resource type="Texture2D" uid="uid://c3rndhouhqr2b" path="res://Resources/Art/BedMade.png" id="16_5erjr"]
+[ext_resource type="AudioStream" uid="uid://bklryuumgok7g" path="res://Resources/SoundEffects/BlanketSound.mp3" id="19_7d0x2"]
+[ext_resource type="AudioStream" uid="uid://hnqt2d4msuxt" path="res://Resources/SoundEffects/FrictionSmall.mp3" id="23_ixrvf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(433, 270)
@@ -70,6 +74,12 @@ texture = ExtResource("10_4f2j3")
 position = Vector2(1448.5, 870)
 shape = SubResource("RectangleShape2D_j6pv1")
 
+[node name="BasketSound" type="AudioStreamPlayer2D" parent="Basket" unique_id=1519567888]
+stream = ExtResource("9_5erjr")
+
+[node name="FreesoundCommunityWoodImpact84721" type="AudioStreamPlayer" parent="Basket" unique_id=194474721]
+stream = ExtResource("10_tvoue")
+
 [node name="WallArtNode" type="Area2D" parent="." unique_id=772246509]
 position = Vector2(963, 290)
 script = ExtResource("9_tvwme")
@@ -118,6 +128,11 @@ texture = ExtResource("16_5erjr")
 position = Vector2(372, 768)
 shape = SubResource("RectangleShape2D_bpa3v")
 
+[node name="BlanketSound" type="AudioStreamPlayer" parent="BedClick" unique_id=1043033209]
+stream = ExtResource("19_7d0x2")
+volume_db = -9.017
+pitch_scale = 1.2
+
 [node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=1962418240]
 position = Vector2(963, 540)
 texture = ExtResource("11_ufar0")
@@ -135,6 +150,11 @@ offset_top = 475.0
 offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("6_5ts6n")
+
+[node name="FrictionSmall" type="AudioStreamPlayer" parent="." unique_id=692648082]
+stream = ExtResource("23_ixrvf")
+volume_db = -7.815
+pitch_scale = 0.63
 
 [connection signal="pressed" from="RightButton" to="." method="_on_right_button_pressed"]
 [connection signal="pressed" from="LeftButton" to="." method="_on_left_button_pressed"]
