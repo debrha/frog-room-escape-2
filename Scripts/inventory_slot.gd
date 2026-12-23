@@ -1,5 +1,5 @@
 class_name InventorySlot
-extends Control # extend Control to get rid of the gray rectangle
+extends Control
 
 var item: Item = null
 var num: int
@@ -9,7 +9,6 @@ func _init(n:int) -> void:
 	num = n
 
 func _ready() -> void:
-	#custom_minimum_size = Vector2(10, 180)
 	background.texture = load("res://Resources/Art/InventoryShadow3.png")
 	custom_minimum_size = background.texture.get_size() * 1.05
 	background.position = Vector2(background.texture.get_width() / 2, background.texture.get_height() / 2)
