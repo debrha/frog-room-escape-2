@@ -19,6 +19,8 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	var item = data["item"]
 	if item.name == "Firewood":
 		add_wood(item.icon)
+		$FreesoundCommunityWoodImpact84721.play()
+		
 	elif item.name == "Match":
 		light_fireplace()
 	var slot: InventorySlot = data["slot"]
@@ -36,5 +38,6 @@ func add_wood(wood: Texture2D) -> void:
 func light_fireplace() -> void:
 	GameManager.object_fire_clicked.emit()
 	$EngyclickFirewoodBurningSound179862.play()
+	#AudioPlayer.play_sfx("FireSound")
 	completed = true
 	get_node("FrogEscapeDarkLitFireplace_2x").visible = true

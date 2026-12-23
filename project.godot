@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 InventoryUi="*uid://cf56marrlwhik"
 GameManager="*uid://cpxcs33c6pmkb"
+AudioPlayer="*uid://dvebton4bnqbj"
 
 [display]
 

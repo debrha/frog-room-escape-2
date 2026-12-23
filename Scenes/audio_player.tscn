@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dvebton4bnqbj"]
+
+[ext_resource type="AudioStream" uid="uid://dxijj4krrh7rp" path="res://Resources/SoundEffects/engyclick-firewood-burning-sound-179862.mp3" id="1_6suua"]
+[ext_resource type="Script" uid="uid://s5urf1selyfe" path="res://Scripts/audio_player.gd" id="1_u4osw"]
+[ext_resource type="AudioStream" uid="uid://ngomc7q48ecb" path="res://Resources/SoundEffects/freesound_community-lake-at-night-77036.mp3" id="2_u4osw"]
+
+[node name="audio_player" type="Node2D" unique_id=1768431980]
+script = ExtResource("1_u4osw")
+
+[node name="FireSound" type="AudioStreamPlayer" parent="." unique_id=1971435086]
+stream = ExtResource("1_6suua")
+
+[node name="OutsideSound" type="AudioStreamPlayer" parent="." unique_id=1806950275]
+stream = ExtResource("2_u4osw")

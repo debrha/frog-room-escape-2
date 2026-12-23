@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="5_xx0g1"]
 [ext_resource type="Texture2D" uid="uid://murjax8g7sxa" path="res://Resources/Art/FrogEscapeWindowClosed2_1@0.75x.png" id="6_sovrl"]
 [ext_resource type="Script" uid="uid://ui1vi4ue2flx" path="res://Scripts/curtain_closed.gd" id="7_4j2kq"]
+[ext_resource type="AudioStream" uid="uid://bai14slvk6qo2" path="res://Resources/SoundEffects/WindowOpen.mp3" id="10_8xtl5"]
 [ext_resource type="Texture2D" uid="uid://b2jj84qf3i8p7" path="res://Resources/Art/WindowWithCurtain.png" id="10_kutoq"]
 [ext_resource type="Texture2D" uid="uid://g6b1mxctqkwe" path="res://Resources/Art/CurtainClosed.png" id="12_aisgb"]
 [ext_resource type="Script" uid="uid://baoo8upkc50t4" path="res://Scripts/desk_clickable.gd" id="12_iw42r"]
@@ -107,6 +108,11 @@ shape = SubResource("RectangleShape2D_bpa3v")
 [node name="WindowWithCurtain" type="Sprite2D" parent="WindowClickable" unique_id=1727453370]
 position = Vector2(81, 328)
 texture = ExtResource("10_kutoq")
+
+[node name="WindowOpen" type="AudioStreamPlayer" parent="WindowClickable" unique_id=194533879]
+stream = ExtResource("10_8xtl5")
+volume_db = -10.035
+pitch_scale = 1.41
 
 [node name="CurtainClosed" type="Area2D" parent="." unique_id=352482113]
 script = ExtResource("7_4j2kq")

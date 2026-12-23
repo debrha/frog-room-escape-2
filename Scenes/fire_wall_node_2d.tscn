@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://mmamqb413iqo" path="res://Resources/Art/FrogEscapeScarf@2x.png" id="4_h6sxt"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_h6sxt"]
 [ext_resource type="AudioStream" uid="uid://dxijj4krrh7rp" path="res://Resources/SoundEffects/engyclick-firewood-burning-sound-179862.mp3" id="6_6iaso"]
+[ext_resource type="AudioStream" uid="uid://phduwqfwrckr" path="res://Resources/SoundEffects/freesound_community-wood-impact-84721.mp3" id="7_5x5el"]
 [ext_resource type="Texture2D" uid="uid://bnuteji0mwnok" path="res://Resources/Art/FrogEscapeDarkLit Fireplace@2x.png" id="7_h6sxt"]
 [ext_resource type="Script" uid="uid://cnk2o8kff6bdj" path="res://Scripts/fireplace.gd" id="7_iv85e"]
 [ext_resource type="Script" uid="uid://dh1abpirpteym" path="res://Scripts/scarf.gd" id="8_7pali"]
@@ -57,6 +58,9 @@ texture = ExtResource("7_h6sxt")
 [node name="EngyclickFirewoodBurningSound179862" type="AudioStreamPlayer" parent="Fire/FireplaceControl" unique_id=257524618]
 stream = ExtResource("6_6iaso")
 parameters/looping = true
+
+[node name="FreesoundCommunityWoodImpact84721" type="AudioStreamPlayer" parent="Fire/FireplaceControl" unique_id=1241302628]
+stream = ExtResource("7_5x5el")
 
 [node name="Scarf" type="Area2D" parent="." unique_id=527452123]
 position = Vector2(-99, -2)
