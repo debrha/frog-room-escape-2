@@ -9,8 +9,8 @@ inventory_slots = [null, null, null, null, null, null, null, null]
 [node name="Inventory" type="VBoxContainer" parent="." unique_id=485611536]
 unique_name_in_owner = true
 custom_maximum_size = Vector2(180, 1100)
-offset_left = 1680.0001
-offset_top = 44.999996
-offset_right = 1860.0001
-offset_bottom = 1094.4738
+offset_left = 1715.0
+offset_top = 37.000004
+offset_right = 1895.0
+offset_bottom = 1086.4738
 scale = Vector2(0.95, 0.95)

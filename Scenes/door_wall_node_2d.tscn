@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://cuvbmf57okcsc" path="res://Resources/Art/CabinetEmptyDark.png" id="9_qv6dj"]
 [ext_resource type="Script" uid="uid://b5vb3pr7j5ybq" path="res://Scripts/cabinet.gd" id="9_xe10e"]
 [ext_resource type="Texture2D" uid="uid://dgr44ck23bvgw" path="res://Resources/Art/LanternDark@0.75x.png" id="10_xe10e"]
+[ext_resource type="AudioStream" uid="uid://bai14slvk6qo2" path="res://Resources/SoundEffects/WindowOpen.mp3" id="11_800hs"]
 [ext_resource type="Script" uid="uid://cqu8chal3b3mm" path="res://Scripts/staff.gd" id="11_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://hv1xdaee6k42" path="res://Resources/Art/LanternLit@0.75x.png" id="12_telmn"]
 [ext_resource type="Texture2D" uid="uid://bjc55hp1c8h2a" path="res://Resources/Art/STaff.png" id="13_f0k5n"]
@@ -83,6 +84,10 @@ shape = SubResource("CircleShape2D_tnmu5")
 visible = false
 position = Vector2(321, 412)
 texture = ExtResource("12_telmn")
+
+[node name="WindowOpen" type="AudioStreamPlayer" parent="Cabinet" unique_id=1208240047]
+stream = ExtResource("11_800hs")
+pitch_scale = 2.0
 
 [node name="Staff" type="Area2D" parent="." unique_id=630981704]
 script = ExtResource("11_f0k5n")

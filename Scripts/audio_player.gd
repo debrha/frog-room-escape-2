@@ -1,5 +1,6 @@
 extends Node
 
-func play_sfx(path: String):
-	$AudioStreamPlayer.stream = load("$FireSound")
-	$AudioStreamPlayer.play()
+@onready var bg_music: AudioStreamPlayer = $BGMusic
+
+func play_music():
+	bg_music.autoplay

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://m14wjlo8mfv" path="res://Scripts/bed_wall_node_2d.gd" id="1_rxjtg"]
 [ext_resource type="Texture2D" uid="uid://bsf1kef1f5lwv" path="res://Resources/Art/FrogDarkWallBed@0.75x.png" id="2_bp0sp"]
+[ext_resource type="PackedScene" uid="uid://dvebton4bnqbj" path="res://Scenes/audio_player.tscn" id="2_mabf8"]
 [ext_resource type="Texture2D" uid="uid://dyiai7boqgdtg" path="res://Resources/Art/WallBed@0.75x.png" id="2_tvwme"]
 [ext_resource type="PackedScene" uid="uid://cvqtpbmfbpf8k" path="res://Scenes/uiButtons.tscn" id="3_bp0sp"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="5_h6su8"]
@@ -38,6 +39,7 @@ size = Vector2(428, 389)
 
 [node name="BedWallNode2D" type="Node2D" unique_id=670338641]
 script = ExtResource("1_rxjtg")
+audio_player = ExtResource("2_mabf8")
 
 [node name="BedWallLight" type="Sprite2D" parent="." unique_id=202457910]
 position = Vector2(960, 540)

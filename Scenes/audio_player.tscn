@@ -3,6 +3,7 @@
 [ext_resource type="AudioStream" uid="uid://dxijj4krrh7rp" path="res://Resources/SoundEffects/engyclick-firewood-burning-sound-179862.mp3" id="1_6suua"]
 [ext_resource type="Script" uid="uid://s5urf1selyfe" path="res://Scripts/audio_player.gd" id="1_u4osw"]
 [ext_resource type="AudioStream" uid="uid://ngomc7q48ecb" path="res://Resources/SoundEffects/freesound_community-lake-at-night-77036.mp3" id="2_u4osw"]
+[ext_resource type="AudioStream" uid="uid://xgcqtu2w1tnp" path="res://Resources/SoundEffects/harumachimusic-travelers-in-the-wind-615858.mp3" id="4_8x5jh"]
 
 [node name="audio_player" type="Node2D" unique_id=1768431980]
 script = ExtResource("1_u4osw")
@@ -12,3 +13,10 @@ stream = ExtResource("1_6suua")
 
 [node name="OutsideSound" type="AudioStreamPlayer" parent="." unique_id=1806950275]
 stream = ExtResource("2_u4osw")
+
+[node name="BGMusic" type="AudioStreamPlayer" parent="." unique_id=1299835453]
+stream = ExtResource("4_8x5jh")
+volume_db = -11.404
+parameters/looping = true
+
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=1264945733]
