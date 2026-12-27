@@ -13,5 +13,5 @@ func _on_left_button_3_pressed() -> void:
 
 func _on_object_fire_clicked():
 	$DarkRoomOverlay.visible = false
-	print("The room is brighter")
+	
 	

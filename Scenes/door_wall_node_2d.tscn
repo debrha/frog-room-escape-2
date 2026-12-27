@@ -66,6 +66,14 @@ shape = SubResource("CircleShape2D_j6pv1")
 [node name="Cabinet" type="Area2D" parent="." unique_id=56219542]
 script = ExtResource("9_xe10e")
 
+[node name="CabinetControl" type="ColorRect" parent="Cabinet" unique_id=2056487198]
+offset_left = 252.0
+offset_top = 574.0
+offset_right = 292.0
+offset_bottom = 614.0
+scale = Vector2(3.48, 2.12)
+color = Color(1, 1, 1, 0)
+
 [node name="CabinetEmptyDark" type="Sprite2D" parent="Cabinet" unique_id=1650451245]
 visible = false
 position = Vector2(312, 450)
@@ -75,15 +83,16 @@ texture = ExtResource("9_qv6dj")
 position = Vector2(10, -17)
 texture = ExtResource("10_xe10e")
 
+[node name="LanternLit_0_75x" type="Sprite2D" parent="Cabinet" unique_id=1490720233]
+visible = false
+position = Vector2(321, 411.99997)
+scale = Vector2(1.0000001, 1)
+texture = ExtResource("12_telmn")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cabinet" unique_id=874654885]
 position = Vector2(317, 422)
 scale = Vector2(1.3, 1)
 shape = SubResource("CircleShape2D_tnmu5")
-
-[node name="LanternLit_0_75x" type="Sprite2D" parent="Cabinet" unique_id=1490720233]
-visible = false
-position = Vector2(321, 412)
-texture = ExtResource("12_telmn")
 
 [node name="WindowOpen" type="AudioStreamPlayer" parent="Cabinet" unique_id=1208240047]
 stream = ExtResource("11_800hs")

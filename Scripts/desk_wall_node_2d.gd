@@ -40,7 +40,7 @@ func _on_object_clicked():
 
 func _on_object_fire_clicked():
 	$DarkRoomOverlay.visible = false
-	print("The room is brighter")
+	#print("The room is brighter")
 
 func _on_object_window_clicked():
 	var pf = $Firefly/Path2D/FireflyPathFollow2D

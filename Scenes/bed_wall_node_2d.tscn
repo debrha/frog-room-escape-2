@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://m14wjlo8mfv" path="res://Scripts/bed_wall_node_2d.gd" id="1_rxjtg"]
 [ext_resource type="Texture2D" uid="uid://bsf1kef1f5lwv" path="res://Resources/Art/FrogDarkWallBed@0.75x.png" id="2_bp0sp"]
-[ext_resource type="PackedScene" uid="uid://dvebton4bnqbj" path="res://Scenes/audio_player.tscn" id="2_mabf8"]
 [ext_resource type="Texture2D" uid="uid://dyiai7boqgdtg" path="res://Resources/Art/WallBed@0.75x.png" id="2_tvwme"]
 [ext_resource type="PackedScene" uid="uid://cvqtpbmfbpf8k" path="res://Scenes/uiButtons.tscn" id="3_bp0sp"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="5_h6su8"]
@@ -24,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://c3rndhouhqr2b" path="res://Resources/Art/BedMade.png" id="16_5erjr"]
 [ext_resource type="AudioStream" uid="uid://bklryuumgok7g" path="res://Resources/SoundEffects/BlanketSound.mp3" id="19_7d0x2"]
 [ext_resource type="AudioStream" uid="uid://hnqt2d4msuxt" path="res://Resources/SoundEffects/FrictionSmall.mp3" id="23_ixrvf"]
+[ext_resource type="AudioStream" uid="uid://xgcqtu2w1tnp" path="res://Resources/SoundEffects/harumachimusic-travelers-in-the-wind-615858.mp3" id="24_mabf8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(433, 270)
@@ -39,7 +39,6 @@ size = Vector2(428, 389)
 
 [node name="BedWallNode2D" type="Node2D" unique_id=670338641]
 script = ExtResource("1_rxjtg")
-audio_player = ExtResource("2_mabf8")
 
 [node name="BedWallLight" type="Sprite2D" parent="." unique_id=202457910]
 position = Vector2(960, 540)
@@ -157,6 +156,11 @@ texture_normal = ExtResource("6_5ts6n")
 stream = ExtResource("23_ixrvf")
 volume_db = -7.815
 pitch_scale = 0.63
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1902603413]
+stream = ExtResource("24_mabf8")
+volume_db = -17.495
+autoplay = true
 
 [connection signal="pressed" from="RightButton" to="." method="_on_right_button_pressed"]
 [connection signal="pressed" from="LeftButton" to="." method="_on_left_button_pressed"]

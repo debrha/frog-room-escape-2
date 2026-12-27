@@ -13,8 +13,10 @@
 [ext_resource type="Script" uid="uid://ui1vi4ue2flx" path="res://Scripts/curtain_closed.gd" id="7_4j2kq"]
 [ext_resource type="AudioStream" uid="uid://bai14slvk6qo2" path="res://Resources/SoundEffects/WindowOpen.mp3" id="10_8xtl5"]
 [ext_resource type="Texture2D" uid="uid://b2jj84qf3i8p7" path="res://Resources/Art/WindowWithCurtain.png" id="10_kutoq"]
+[ext_resource type="AudioStream" uid="uid://ngomc7q48ecb" path="res://Resources/SoundEffects/freesound_community-lake-at-night-77036.mp3" id="11_aww3q"]
 [ext_resource type="Texture2D" uid="uid://g6b1mxctqkwe" path="res://Resources/Art/CurtainClosed.png" id="12_aisgb"]
 [ext_resource type="Script" uid="uid://baoo8upkc50t4" path="res://Scripts/desk_clickable.gd" id="12_iw42r"]
+[ext_resource type="AudioStream" uid="uid://itc0jfb8pggq" path="res://Resources/SoundEffects/spinopel-open-the-curtain-644956.mp3" id="13_hf3du"]
 [ext_resource type="Script" uid="uid://bqja8w6bej3ls" path="res://Scenes/teapot_click.gd" id="14_aisgb"]
 [ext_resource type="Texture2D" uid="uid://b3upcpiuyj31k" path="res://Resources/Art/TeaTowelFront.png" id="16_hcb21"]
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_l210q"]
@@ -114,12 +116,18 @@ stream = ExtResource("10_8xtl5")
 volume_db = -10.035
 pitch_scale = 1.41
 
+[node name="FreesoundCommunityLakeAtNight77036" type="AudioStreamPlayer" parent="WindowClickable" unique_id=317071569]
+stream = ExtResource("11_aww3q")
+
 [node name="CurtainClosed" type="Area2D" parent="." unique_id=352482113]
 script = ExtResource("7_4j2kq")
 
 [node name="FrogEscapeCurtainClosed_2x" type="Sprite2D" parent="CurtainClosed" unique_id=1205024841]
 position = Vector2(327, 330)
 texture = ExtResource("12_aisgb")
+
+[node name="SpinopelOpenTheCurtain644956" type="AudioStreamPlayer" parent="CurtainClosed" unique_id=74080305]
+stream = ExtResource("13_hf3du")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CurtainClosed" unique_id=862290851]
 position = Vector2(406, 357)

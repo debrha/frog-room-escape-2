@@ -15,6 +15,8 @@
 [ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_da3bv"]
 [ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
+[ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_bn67i"]
+[ext_resource type="Script" uid="uid://denqfoga5eqho" path="res://Scripts/teapot_control.gd" id="17_gfwgg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
 size = Vector2(87, 626)
@@ -109,6 +111,21 @@ script = ExtResource("12_j4oy4")
 [node name="ChairClickCollisionShape2D" type="CollisionShape2D" parent="ChairClick" unique_id=1786199841]
 position = Vector2(678.75, 701.75)
 shape = SubResource("RectangleShape2D_5agj7")
+
+[node name="TeapotControl" type="ColorRect" parent="." unique_id=132117358]
+offset_left = 1020.99994
+offset_top = 460.00003
+offset_right = 1061.0
+offset_bottom = 500.00003
+scale = Vector2(3.2400196, 3)
+color = Color(1, 1, 1, 0)
+script = ExtResource("17_gfwgg")
+
+[node name="Teapot" type="Sprite2D" parent="TeapotControl" unique_id=659698300]
+visible = false
+position = Vector2(17.592499, 28.333328)
+scale = Vector2(0.2401303, 0.2593423)
+texture = ExtResource("16_bn67i")
 
 [connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
 [connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]

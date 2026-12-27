@@ -21,11 +21,13 @@ func _input_event(_viewport, event, _shape_idx):
 			state = ItemState.OPEN
 			$Drawer.play()
 		elif state == ItemState.OPEN:
-			#add key to inventory
+			#add letter to inventory
 			InventoryUi.add_item_to_slot("letter")
 			open.visible = true
 			letter.visible = false
 			state = ItemState.EMPTY_OPEN
+			$FrictionSmall.play()
+			
 		elif state == ItemState.EMPTY_OPEN:
 			open.visible = false
 			letter.visible = false

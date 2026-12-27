@@ -18,7 +18,7 @@ extends Area2D
 
 
 
-enum ItemState { CLOSED, OPEN, LIT, EMPTY_OPEN, EMPTY_CLOSED }
+enum ItemState { CLOSED, OPEN, EMPTY_OPEN, EMPTY_CLOSED }
 
 var state = ItemState.CLOSED
 
@@ -37,16 +37,18 @@ func _input_event(_viewport, event, _shape_idx):
 		if state == ItemState.CLOSED:
 			open.visible = true
 			unlit.visible = true
-			lit.visible = false
+			#lit.visible = false
 			state = ItemState.OPEN
 			$WindowOpen.play()
-		elif state == ItemState.OPEN:
-			open.visible = true
-			unlit.visible = false
-			lit.visible = true
-			state = ItemState.LIT
+			GameManager.object_cabinet_clicked.emit()
 			
-		elif state == ItemState.LIT:
+		#elif state == ItemState.OPEN:
+			#open.visible = true
+			#unlit.visible = false
+			#lit.visible = true
+			#state = ItemState.LIT
+			
+		elif state == ItemState.OPEN:
 			#add lamp to inventory
 			InventoryUi.add_item_to_slot("lamp")
 			open.visible = true
@@ -57,13 +59,13 @@ func _input_event(_viewport, event, _shape_idx):
 		elif state == ItemState.EMPTY_OPEN:
 			open.visible = false
 			unlit.visible = false
-			lit.visible = false
+			#lit.visible = false
 			state = ItemState.EMPTY_CLOSED
 			$WindowOpen.play()
 		elif ItemState.EMPTY_CLOSED:
 			open.visible = true
 			unlit.visible = false
-			lit.visible = false
+			#lit.visible = false
 			state = ItemState.EMPTY_OPEN
 			$WindowOpen.play()
 			
