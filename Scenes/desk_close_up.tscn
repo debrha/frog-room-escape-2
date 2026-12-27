@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://crsax6knt0bm4" path="res://Resources/Art/TeapotTop.png" id="13_7pe6w"]
 [ext_resource type="Script" uid="uid://12l5pg34yl4c" path="res://Scripts/teapot_top.gd" id="14_7pe6w"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="16_f6mfe"]
+[ext_resource type="AudioStream" uid="uid://c2aa1hdv3n21c" path="res://Resources/SoundEffects/MetalClank.mp3" id="18_mljfb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(222, 78)
@@ -106,6 +107,9 @@ script = ExtResource("14_7pe6w")
 [node name="TeapotTopArt" type="Sprite2D" parent="TeapotTop" unique_id=1140917253]
 position = Vector2(1412, 475)
 texture = ExtResource("13_7pe6w")
+
+[node name="MetalClank" type="AudioStreamPlayer" parent="TeapotTop" unique_id=1746642670]
+stream = ExtResource("18_mljfb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TeapotTop" unique_id=2002716374]
 position = Vector2(1427, 475)

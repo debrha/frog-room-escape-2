@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://b3upcpiuyj31k" path="res://Resources/Art/TeaTowelFront.png" id="16_hcb21"]
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_l210q"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="18_aisgb"]
+[ext_resource type="AudioStream" uid="uid://c2aa1hdv3n21c" path="res://Resources/SoundEffects/MetalClank.mp3" id="19_5vg5e"]
 
 [sub_resource type="Curve2D" id="Curve2D_quqh1"]
 bake_interval = 74.82
@@ -151,6 +152,10 @@ script = ExtResource("14_aisgb")
 [node name="Teapot" type="Sprite2D" parent="TeapotClick" unique_id=53276008]
 position = Vector2(1547, 341)
 texture = ExtResource("16_l210q")
+
+[node name="MetalClank" type="AudioStreamPlayer" parent="TeapotClick" unique_id=1597438830]
+stream = ExtResource("19_5vg5e")
+volume_db = 10.947
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TeapotClick" unique_id=538700882]
 position = Vector2(1547, 348)
