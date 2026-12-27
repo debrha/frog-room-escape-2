@@ -17,6 +17,7 @@
 [ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_bn67i"]
 [ext_resource type="Script" uid="uid://denqfoga5eqho" path="res://Scripts/teapot_control.gd" id="17_gfwgg"]
+[ext_resource type="AudioStream" uid="uid://voiat3vvxlv7" path="res://Resources/SoundEffects/TeapotWhistle.mp3" id="18_gfwgg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
 size = Vector2(87, 626)
@@ -127,5 +128,13 @@ position = Vector2(17.592499, 28.333328)
 scale = Vector2(0.2401303, 0.2593423)
 texture = ExtResource("16_bn67i")
 
+[node name="WhistleTimer" type="Timer" parent="TeapotControl/Teapot" unique_id=277139750]
+wait_time = 5.0
+
+[node name="TeapotWhistle" type="AudioStreamPlayer" parent="TeapotControl/Teapot/WhistleTimer" unique_id=1409620166]
+stream = ExtResource("18_gfwgg")
+parameters/looping = true
+
 [connection signal="pressed" from="RightButton3" to="." method="_on_right_button_3_pressed"]
 [connection signal="pressed" from="LeftButton3" to="." method="_on_left_button_3_pressed"]
+[connection signal="timeout" from="TeapotControl/Teapot/WhistleTimer" to="TeapotControl" method="_on_whistle_timer_timeout"]

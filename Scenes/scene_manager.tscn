@@ -20,3 +20,4 @@ volume_db = -16.877
 [node name="OutsideSound" type="AudioStreamPlayer" parent="." unique_id=1401968264]
 stream = ExtResource("4_8j8h1")
 volume_db = -15.509
+parameters/looping = true
