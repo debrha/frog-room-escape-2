@@ -23,7 +23,6 @@
 [ext_resource type="Texture2D" uid="uid://c3rndhouhqr2b" path="res://Resources/Art/BedMade.png" id="16_5erjr"]
 [ext_resource type="AudioStream" uid="uid://bklryuumgok7g" path="res://Resources/SoundEffects/BlanketSound.mp3" id="19_7d0x2"]
 [ext_resource type="AudioStream" uid="uid://hnqt2d4msuxt" path="res://Resources/SoundEffects/FrictionSmall.mp3" id="23_ixrvf"]
-[ext_resource type="AudioStream" uid="uid://xgcqtu2w1tnp" path="res://Resources/SoundEffects/harumachimusic-travelers-in-the-wind-615858.mp3" id="24_mabf8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
 size = Vector2(433, 270)
@@ -156,11 +155,6 @@ texture_normal = ExtResource("6_5ts6n")
 stream = ExtResource("23_ixrvf")
 volume_db = -7.815
 pitch_scale = 0.63
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1902603413]
-stream = ExtResource("24_mabf8")
-volume_db = -17.495
-autoplay = true
 
 [connection signal="pressed" from="RightButton" to="." method="_on_right_button_pressed"]
 [connection signal="pressed" from="LeftButton" to="." method="_on_left_button_pressed"]

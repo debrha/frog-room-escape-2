@@ -8,11 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://cy2ohbcctff81" path="res://Resources/Art/FrogEscapeDarkDesktopOnly@2x.png" id="4_76bbf"]
 [ext_resource type="Texture2D" uid="uid://ct5rrmkl8ygnj" path="res://Resources/Art/FrogEscapeDarkKey@2x.png" id="4_a83ub"]
 [ext_resource type="Texture2D" uid="uid://d0aewpr8fg4q8" path="res://Resources/Art/FrogEscapeDarkMap@2x.png" id="5_76bbf"]
+[ext_resource type="AudioStream" uid="uid://do4mmgndq0ls2" path="res://Resources/SoundEffects/freesound_community-key-get-39925.mp3" id="6_ft3tw"]
 [ext_resource type="Script" uid="uid://dd384oueewvxr" path="res://Scripts/drawer_big.gd" id="6_pp2ml"]
-[ext_resource type="AudioStream" uid="uid://cuh5tfy7vcswx" path="res://Resources/SoundEffects/Drawer2.mp3" id="6_yyy7x"]
+[ext_resource type="AudioStream" uid="uid://cuh5tfy7vcswx" path="res://Resources/SoundEffects/Drawer2.mp3" id="6_unuc6"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="8_m6tib"]
 [ext_resource type="Texture2D" uid="uid://bv8d8n101g5xj" path="res://Resources/Art/Letter.png" id="10_yrwpb"]
-[ext_resource type="AudioStream" uid="uid://d3erqss73a25e" path="res://Resources/SoundEffects/Drawer.mp3" id="11_ft3tw"]
+[ext_resource type="AudioStream" uid="uid://dq4a45r620uwm" path="res://Resources/SoundEffects/Drawer1.mp3" id="11_ft3tw"]
 [ext_resource type="AudioStream" uid="uid://hnqt2d4msuxt" path="res://Resources/SoundEffects/FrictionSmall.mp3" id="12_ft3tw"]
 [ext_resource type="Texture2D" uid="uid://80bql07mqbi3" path="res://Resources/Art/TeaTowel.png" id="12_i7gu1"]
 [ext_resource type="Texture2D" uid="uid://crsax6knt0bm4" path="res://Resources/Art/TeapotTop.png" id="13_7pe6w"]
@@ -55,7 +56,10 @@ position = Vector2(554, 759)
 shape = SubResource("RectangleShape2D_j6pv1")
 
 [node name="Drawer2" type="AudioStreamPlayer" parent="DrawerSmall" unique_id=49645975]
-stream = ExtResource("6_yyy7x")
+stream = ExtResource("6_unuc6")
+
+[node name="FreesoundCommunityKeyGet39925" type="AudioStreamPlayer" parent="DrawerSmall" unique_id=208085616]
+stream = ExtResource("6_ft3tw")
 
 [node name="DrawerBig" type="Area2D" parent="." unique_id=1852053477]
 script = ExtResource("6_pp2ml")
@@ -81,7 +85,7 @@ texture = ExtResource("5_76bbf")
 position = Vector2(1021.5, 759.5)
 shape = SubResource("RectangleShape2D_tnmu5")
 
-[node name="Drawer" type="AudioStreamPlayer" parent="DrawerBig" unique_id=66205541]
+[node name="Drawer1" type="AudioStreamPlayer" parent="DrawerBig" unique_id=1689997890]
 stream = ExtResource("11_ft3tw")
 
 [node name="FrictionSmall" type="AudioStreamPlayer" parent="DrawerBig" unique_id=534618901]
