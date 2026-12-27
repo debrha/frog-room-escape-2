@@ -13,6 +13,9 @@ const SCENE_PATHS = {
 }
 
 func _ready():
+	GameManager.object_fire_clicked.connect(_on_object_fire_clicked)
+	GameManager.object_window_clicked.connect(_on_object_window_clicked)
+	
 	for scene_name in SCENE_PATHS:
 		print("Loading scene ", scene_name)
 		var packed_scene = load(SCENE_PATHS[scene_name])
@@ -39,3 +42,8 @@ func switch_scene(scene_name: String):
 	current_scene.show()
 	current_scene.process_mode = Node.PROCESS_MODE_INHERIT
 	
+func _on_object_fire_clicked():
+	$FireSound.play()
+	
+func _on_object_window_clicked():
+	$OutsideSound.play()

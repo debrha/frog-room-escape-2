@@ -37,7 +37,6 @@ func add_wood(wood: Texture2D) -> void:
 	
 func light_fireplace() -> void:
 	GameManager.object_fire_clicked.emit()
-	$EngyclickFirewoodBurningSound179862.play()
-	#AudioPlayer.play_sfx("FireSound")
+	#$EngyclickFirewoodBurningSound179862.play()
 	completed = true
 	get_node("FrogEscapeDarkLitFireplace_2x").visible = true
