@@ -2,7 +2,7 @@ extends Node2D
 
 func _ready():
 	GameManager.object_fire_clicked.connect(_on_object_fire_clicked)
-	GameManager.object_fire_clicked.connect(_on_object_window_clicked)
+	GameManager.object_window_clicked.connect(_on_object_window_clicked)
 	GameManager.object_cabinet_clicked.connect(_on_object_cabinet_clicked)
 
 func _on_right_button_2_pressed() -> void:

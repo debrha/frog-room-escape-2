@@ -17,6 +17,8 @@
 [ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_bn67i"]
 [ext_resource type="Script" uid="uid://denqfoga5eqho" path="res://Scripts/teapot_control.gd" id="17_gfwgg"]
+[ext_resource type="AudioStream" uid="uid://c2aa1hdv3n21c" path="res://Resources/SoundEffects/MetalClank.mp3" id="17_qlj0a"]
+[ext_resource type="Texture2D" uid="uid://bh3oyov6f4kvx" path="res://Resources/Art/SteamPuff.png" id="18_ei4dn"]
 [ext_resource type="AudioStream" uid="uid://voiat3vvxlv7" path="res://Resources/SoundEffects/TeapotWhistle.mp3" id="18_gfwgg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmu5"]
@@ -122,6 +124,9 @@ scale = Vector2(3.2400196, 3)
 color = Color(1, 1, 1, 0)
 script = ExtResource("17_gfwgg")
 
+[node name="MetalClank" type="AudioStreamPlayer" parent="TeapotControl" unique_id=667478730]
+stream = ExtResource("17_qlj0a")
+
 [node name="Teapot" type="Sprite2D" parent="TeapotControl" unique_id=659698300]
 visible = false
 position = Vector2(17.592499, 28.333328)
@@ -130,6 +135,19 @@ texture = ExtResource("16_bn67i")
 
 [node name="WhistleTimer" type="Timer" parent="TeapotControl/Teapot" unique_id=277139750]
 wait_time = 5.0
+
+[node name="SteamPuffs" type="CPUParticles2D" parent="TeapotControl/Teapot/WhistleTimer" unique_id=1085184830]
+visible = false
+modulate = Color(1, 1, 1, 0.27450982)
+position = Vector2(983, 527)
+texture = ExtResource("18_ei4dn")
+speed_scale = 0.25
+randomness = 0.82
+spread = 108.27
+gravity = Vector2(0, -150)
+angle_max = 577.4
+scale_amount_min = 2.0
+scale_amount_max = 4.0
 
 [node name="TeapotWhistle" type="AudioStreamPlayer" parent="TeapotControl/Teapot/WhistleTimer" unique_id=1409620166]
 stream = ExtResource("18_gfwgg")

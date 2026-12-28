@@ -25,6 +25,7 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	var item = data["item"]
 	if item.name == "Teapot":
 		$Teapot.visible = true
+		$MetalClank.play()
 	var slot: InventorySlot = data["slot"]
 	slot.clear()
 	whistle_timer.start()
@@ -34,6 +35,7 @@ func _on_whistle_timer_timeout():
 	#print("Timer timed out!")
 	if whistle_sound.stream:
 		whistle_sound.play()
+		$Teapot/WhistleTimer/SteamPuffs.visible = true
 		print("Sound playing")
 	else:
 		print("ERROR: No sound stream assigned")
