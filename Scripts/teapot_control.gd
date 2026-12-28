@@ -28,7 +28,7 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 func _on_whistle_timer_timeout():
 	if whistle_sound.stream:
 		whistle_sound.play()
-		$Teapot/WhistleTimer/SteamPuffs.visible = true
+		$Teapot/SteamPuffs.visible = true
 		print("Sound playing")
 	else:
 		print("ERROR: No sound stream assigned")
