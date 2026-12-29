@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://d1643wue2gcyl" path="res://Scripts/door.gd" id="4_ts8m2"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="4_wdnkk"]
 [ext_resource type="Texture2D" uid="uid://dm6etlyoxrrsq" path="res://Resources/Art/DoorOpen.png" id="6_166kf"]
+[ext_resource type="Script" uid="uid://r5ksbj2y5qsg" path="res://Scripts/cabinet_control.gd" id="8_mf5eb"]
 [ext_resource type="Texture2D" uid="uid://cuvbmf57okcsc" path="res://Resources/Art/CabinetEmptyDark.png" id="9_qv6dj"]
 [ext_resource type="Script" uid="uid://b5vb3pr7j5ybq" path="res://Scripts/cabinet.gd" id="9_xe10e"]
 [ext_resource type="Texture2D" uid="uid://dgr44ck23bvgw" path="res://Resources/Art/LanternDark@0.75x.png" id="10_xe10e"]
@@ -67,12 +68,14 @@ shape = SubResource("CircleShape2D_j6pv1")
 script = ExtResource("9_xe10e")
 
 [node name="CabinetControl" type="ColorRect" parent="Cabinet" unique_id=2056487198]
+unique_name_in_owner = true
 offset_left = 252.0
 offset_top = 574.0
 offset_right = 292.0
 offset_bottom = 614.0
 scale = Vector2(3.48, 2.12)
 color = Color(1, 1, 1, 0)
+script = ExtResource("8_mf5eb")
 
 [node name="CabinetEmptyDark" type="Sprite2D" parent="Cabinet" unique_id=1650451245]
 visible = false
