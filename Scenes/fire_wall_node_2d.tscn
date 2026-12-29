@@ -139,15 +139,18 @@ wait_time = 5.0
 [node name="SteamPuffs" type="CPUParticles2D" parent="TeapotControl/Teapot/WhistleTimer" unique_id=1085184830]
 visible = false
 modulate = Color(1, 1, 1, 0.27450982)
-position = Vector2(983, 527)
+position = Vector2(974, 522)
 texture = ExtResource("18_ei4dn")
 speed_scale = 0.25
 randomness = 0.82
-spread = 108.27
+direction = Vector2(1, 2)
+spread = 180.0
 gravity = Vector2(0, -150)
 angle_max = 577.4
 scale_amount_min = 2.0
-scale_amount_max = 4.0
+scale_amount_max = 8.0
+color = Color(1, 1, 1, 0.3882353)
+hue_variation_max = 0.58
 
 [node name="TeapotWhistle" type="AudioStreamPlayer" parent="TeapotControl/Teapot/WhistleTimer" unique_id=1409620166]
 stream = ExtResource("18_gfwgg")

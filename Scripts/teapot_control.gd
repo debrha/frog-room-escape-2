@@ -3,7 +3,6 @@ extends ColorRect
 var completed = false
 @onready var whistle_timer = $Teapot/WhistleTimer
 @onready var whistle_sound = $Teapot/WhistleTimer/TeapotWhistle
-@onready var tween = create_tween()
 
 
 func _ready():

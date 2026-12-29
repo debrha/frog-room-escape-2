@@ -22,7 +22,9 @@ func _process(delta):
 		if pf.progress_ratio >= 1.0:
 			print("Firefly is in")
 			$Firefly/Path2D/FireflyPathFollow2D/FireflyOutside.visible = false
+			$Firefly/Path2D/FireflyPathFollow2D/Glow.visible = false
 			$FireflyInside/Path2DInside/PathFollow2D/FireflyInside.visible = true
+			$FireflyInside/Path2DInside/PathFollow2D/Glow2.visible = true
 			state = STATE_INSIDE
 
 	if state == STATE_INSIDE:

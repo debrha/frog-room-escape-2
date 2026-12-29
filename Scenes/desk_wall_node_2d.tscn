@@ -3,12 +3,12 @@
 [ext_resource type="Script" uid="uid://b7m36hpmyji4" path="res://Scripts/desk_wall_node_2d.gd" id="1_k351o"]
 [ext_resource type="Texture2D" uid="uid://54sfk1rwynti" path="res://Resources/Art/FrogEscapeWallDesk@2x.png" id="1_vd6dm"]
 [ext_resource type="Texture2D" uid="uid://bmta0wgbsckuq" path="res://Resources/Art/FrogEscapeArrowRight@2x.png" id="4_gu2ml"]
+[ext_resource type="Texture2D" uid="uid://ch45ljiiap7ql" path="res://Resources/Art/GlowFrames.png" id="4_ykhgn"]
 [ext_resource type="Texture2D" uid="uid://cgg2ai62cxarw" path="res://Resources/Art/FrogEscapeWindowOpen2@0.75x.png" id="5_4j2kq"]
 [ext_resource type="Texture2D" uid="uid://2t4k57k1idm6" path="res://Resources/Art/FrogEscapeArrowLeft@2x.png" id="5_61b0i"]
 [ext_resource type="Script" uid="uid://l78iswyywwox" path="res://Scenes/path_follow_2d.gd" id="5_hcb21"]
 [ext_resource type="Script" uid="uid://depov6pwp6amq" path="res://Scripts/path_follow_2d.gd" id="5_quqh1"]
 [ext_resource type="Script" uid="uid://d3ems1wjtr231" path="res://Scripts/window_clickable.gd" id="5_sovrl"]
-[ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="5_xx0g1"]
 [ext_resource type="Texture2D" uid="uid://murjax8g7sxa" path="res://Resources/Art/FrogEscapeWindowClosed2_1@0.75x.png" id="6_sovrl"]
 [ext_resource type="Script" uid="uid://ui1vi4ue2flx" path="res://Scripts/curtain_closed.gd" id="7_4j2kq"]
 [ext_resource type="AudioStream" uid="uid://bai14slvk6qo2" path="res://Resources/SoundEffects/WindowOpen.mp3" id="10_8xtl5"]
@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_l210q"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="18_aisgb"]
 [ext_resource type="AudioStream" uid="uid://c2aa1hdv3n21c" path="res://Resources/SoundEffects/MetalClank.mp3" id="19_5vg5e"]
+[ext_resource type="Texture2D" uid="uid://cr5fymh0o1g23" path="res://Resources/Art/FireflyFrames.png" id="23_ykhgn"]
 
 [sub_resource type="Curve2D" id="Curve2D_quqh1"]
 bake_interval = 74.82
@@ -29,6 +30,50 @@ _data = {
 "points": PackedVector2Array(-46.46792, 84.2231, 46.46792, -84.2231, 391, 350, -24.20204, -4.840408, 0, 0, 591, 408, -47.713013, 34.487724, 47.713013, -34.487724, 674, 386, 0, 0, 0, 0, 700, 336, 90.60305, 48.836548, -90.60305, -48.836548, 642, 215, 0, -32.914776, 0, 32.914776, 511, 344, 9.680816, -38.723263, -9.680816, 38.723263, 509, 470, -69.70187, 209.10562, 69.70187, -209.10562, 391, 350)
 }
 point_count = 8
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ykhgn"]
+atlas = ExtResource("4_ykhgn")
+region = Rect2(0, 0, 228, 229)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3j13n"]
+atlas = ExtResource("4_ykhgn")
+region = Rect2(228, 0, 228, 229)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bpa3v"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_ykhgn")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_3j13n")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxqhg"]
+atlas = ExtResource("23_ykhgn")
+region = Rect2(0, 0, 82, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgiis"]
+atlas = ExtResource("23_ykhgn")
+region = Rect2(82, 0, 82, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j6pv1"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_rxqhg")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_jgiis")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="Curve2D" id="Curve2D_8xtl5"]
 _data = {
@@ -43,7 +88,7 @@ size = Vector2(344, 130)
 size = Vector2(832, 752)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
-size = Vector2(603, 271)
+size = Vector2(480, 271)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 122.0041
@@ -63,14 +108,23 @@ position = Vector2(-20, 28)
 curve = SubResource("Curve2D_quqh1")
 
 [node name="FireflyPathFollow2D" type="PathFollow2D" parent="Firefly/Path2D" unique_id=1951534611]
-position = Vector2(511.2536, 339.57532)
-rotation = 1.5971841
-progress = 733.42065
+position = Vector2(391, 350)
+rotation = -1.0666302
 script = ExtResource("5_quqh1")
 
-[node name="FireflyOutside" type="Sprite2D" parent="Firefly/Path2D/FireflyPathFollow2D" unique_id=518831825]
-rotation = 1.9198622
-texture = ExtResource("5_xx0g1")
+[node name="Glow" type="AnimatedSprite2D" parent="Firefly/Path2D/FireflyPathFollow2D" unique_id=1511471810]
+position = Vector2(-0.87557983, 0.48309326)
+rotation = 1.834341
+scale = Vector2(1.0000001, 1.0000001)
+sprite_frames = SubResource("SpriteFrames_bpa3v")
+autoplay = "default"
+
+[node name="FireflyOutside" type="AnimatedSprite2D" parent="Firefly/Path2D/FireflyPathFollow2D" unique_id=1912678173]
+position = Vector2(-0.8755699, 0.48306525)
+rotation = 1.834341
+scale = Vector2(1.0000001, 1.0000001)
+sprite_frames = SubResource("SpriteFrames_j6pv1")
+autoplay = "default"
 
 [node name="FireflyInside" type="Control" parent="." unique_id=1505662179]
 layout_mode = 3
@@ -87,10 +141,20 @@ rotation = -0.6299947
 loop = false
 script = ExtResource("5_hcb21")
 
-[node name="FireflyInside" type="Sprite2D" parent="FireflyInside/Path2DInside/PathFollow2D" unique_id=695356077]
+[node name="Glow2" type="AnimatedSprite2D" parent="FireflyInside/Path2DInside/PathFollow2D" unique_id=254657163]
 visible = false
-rotation = 1.6877334
-texture = ExtResource("5_xx0g1")
+position = Vector2(-15.587753, 1.0106201)
+rotation = 1.3977054
+scale = Vector2(1.0000001, 1.0000001)
+sprite_frames = SubResource("SpriteFrames_bpa3v")
+autoplay = "default"
+
+[node name="FireflyInside" type="AnimatedSprite2D" parent="FireflyInside/Path2DInside/PathFollow2D" unique_id=567073721]
+visible = false
+position = Vector2(7.867813e-06, 4.2915344e-06)
+rotation = 1.7348573
+sprite_frames = SubResource("SpriteFrames_j6pv1")
+autoplay = "default"
 
 [node name="WindowClickable" type="Area2D" parent="." unique_id=14198234]
 script = ExtResource("5_sovrl")
@@ -139,7 +203,7 @@ shape = SubResource("RectangleShape2D_tnmu5")
 script = ExtResource("12_iw42r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeskClickable" unique_id=1419186334]
-position = Vector2(1229.5, 445.5)
+position = Vector2(1168, 445.5)
 shape = SubResource("RectangleShape2D_j6pv1")
 
 [node name="TeaTowelFront" type="Sprite2D" parent="." unique_id=2131553328]
