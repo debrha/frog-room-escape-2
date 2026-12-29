@@ -136,7 +136,7 @@ texture = ExtResource("16_bn67i")
 [node name="SteamPuffs" type="CPUParticles2D" parent="TeapotControl/Teapot" unique_id=1085184830]
 visible = false
 modulate = Color(1, 1, 1, 0.27450982)
-position = Vector2(-122.10376, -23.135437)
+position = Vector2(-133.67148, -28.276648)
 scale = Vector2(1.2853026, 1.2853025)
 texture = ExtResource("18_ei4dn")
 speed_scale = 0.25
@@ -145,7 +145,8 @@ spread = 108.27
 gravity = Vector2(0, -150)
 angle_max = 577.4
 scale_amount_min = 2.0
-scale_amount_max = 4.0
+scale_amount_max = 8.0
+color = Color(1, 1, 1, 0.58431375)
 
 [node name="WhistleTimer" type="Timer" parent="TeapotControl/Teapot" unique_id=277139750]
 wait_time = 5.0
