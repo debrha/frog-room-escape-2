@@ -5,7 +5,7 @@ var state = STATE_IDLE
 
 func _ready():
 	GameManager.object_clicked.connect(_on_object_clicked)
-	GameManager.object_fire_clicked.connect(_on_object_fire_clicked)
+	GameManager.fire_lit.connect(_on_fire_lit)
 	GameManager.object_window_clicked.connect(_on_object_window_clicked)
 
 func _process(delta):
@@ -40,7 +40,7 @@ func _on_left_button_1_pressed():
 func _on_object_clicked():
 	$TeapotClick/Teapot.visible = false
 
-func _on_object_fire_clicked():
+func _on_fire_lit():
 	$DarkRoomOverlay.visible = false
 	#print("The room is brighter")
 

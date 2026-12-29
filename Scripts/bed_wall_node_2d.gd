@@ -2,8 +2,7 @@ extends Node2D
 
 
 func _ready():
-	GameManager.object_fire_clicked.connect(_on_object_fire_clicked)
-
+	GameManager.fire_lit.connect(_on_fire_lit)
 
 func _on_right_button_pressed():
 	get_tree().root.get_node("SceneManager").switch_scene("fire")
@@ -13,5 +12,5 @@ func _on_left_button_pressed():
 	get_tree().root.get_node("SceneManager").switch_scene("door")
 	#get_tree().change_scene_to_file("res://Scenes/door_wall_node_2d.tscn")
 
-func _on_object_fire_clicked():
+func _on_fire_lit():
 	$DarkRoomOverlay.visible = false

@@ -2,10 +2,6 @@ extends ColorRect
 
 var completed = false
 var has_wood = false
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 	
 func _can_drop_data(_at_position: Vector2, data: Variant) -> bool:
 	if completed:
@@ -36,7 +32,6 @@ func add_wood(wood: Texture2D) -> void:
 	add_child(wood_sprite)
 	
 func light_fireplace() -> void:
-	GameManager.object_fire_clicked.emit()
-	#$EngyclickFirewoodBurningSound179862.play()
 	completed = true
 	get_node("FrogEscapeDarkLitFireplace_2x").visible = true
+	GameManager.fire_lit.emit()
