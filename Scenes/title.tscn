@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://datdqi58wvhj5"]
+
+[ext_resource type="Texture2D" uid="uid://be8ejvrow6lmf" path="res://Resources/Art/TitleScreenBkgd.png" id="1_yosvi"]
+[ext_resource type="Texture2D" uid="uid://ctd12g00pygv1" path="res://Resources/Art/NightHopTitle.png" id="2_2qdx2"]
+[ext_resource type="Texture2D" uid="uid://cops3u7dgl2bw" path="res://Resources/Art/ButtonContinue.png" id="3_3eqdi"]
+[ext_resource type="Texture2D" uid="uid://dlo3h52gnffin" path="res://Resources/Art/ButtonNewGame.png" id="4_yu0ss"]
+[ext_resource type="Texture2D" uid="uid://dit2pyoupcgww" path="res://Resources/Art/ButtonSettings.png" id="5_6aagf"]
+
+[node name="Title" type="Node2D" unique_id=1430416085]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=103555815]
+position = Vector2(960, 540)
+texture = ExtResource("1_yosvi")
+
+[node name="NightHopTitle" type="Sprite2D" parent="." unique_id=2036497079]
+position = Vector2(973, 459.99997)
+scale = Vector2(0.87698895, 0.876989)
+texture = ExtResource("2_2qdx2")
+
+[node name="ButtonContinue" type="Sprite2D" parent="." unique_id=1481307838]
+position = Vector2(957, 866)
+texture = ExtResource("3_3eqdi")
+
+[node name="ButtonNewGame" type="Sprite2D" parent="." unique_id=432030206]
+position = Vector2(645, 866)
+texture = ExtResource("4_yu0ss")
+
+[node name="ButtonSettings" type="Sprite2D" parent="." unique_id=1601892392]
+position = Vector2(1269, 866)
+texture = ExtResource("5_6aagf")

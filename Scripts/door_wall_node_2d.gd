@@ -40,9 +40,12 @@ func _on_object_cabinet_clicked():
 func _on_cabinet_timer_timeout(timer: Timer) -> void:
 	var firefly_sprite = $FireflyLantern/Path2D/PathFollow2D/FireflyLanternSprite
 	var lantern_lit = $Cabinet/LanternLit_0_75x
+	var glow = $FireflyLantern/Path2D/PathFollow2D/Glow
 
 	if firefly_sprite:
 		firefly_sprite.visible = false
+	if glow:
+		glow.visible = false
 	if lantern_lit:
 		lantern_lit.visible = true
 	print("Firefly reached end, sprite hidden")

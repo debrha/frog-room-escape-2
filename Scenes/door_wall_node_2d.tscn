@@ -17,8 +17,9 @@
 [ext_resource type="Texture2D" uid="uid://bjc55hp1c8h2a" path="res://Resources/Art/STaff.png" id="13_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://be1kwglub55wk" path="res://Resources/Art/Firefly2.png" id="14_imlv0"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="15_t3hhw"]
-[ext_resource type="Texture2D" uid="uid://b5y1owlyldxj0" path="res://Resources/Art/Firefly1.png" id="17_ppoal"]
 [ext_resource type="Script" uid="uid://2uk24g2ke4e2" path="res://Scripts/cabinet_path_follow_2d.gd" id="17_qlp5i"]
+[ext_resource type="Texture2D" uid="uid://ch45ljiiap7ql" path="res://Resources/Art/GlowFrames.png" id="19_mf5eb"]
+[ext_resource type="Texture2D" uid="uid://cr5fymh0o1g23" path="res://Resources/Art/FireflyFrames.png" id="20_vfd8h"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
 radius = 137.05838
@@ -34,6 +35,50 @@ _data = {
 "points": PackedVector2Array(0, 0, 0, 0, 358, 207, -80.155914, 33.875416, 80.155914, -33.875416, 410, 95, -0.47711855, -84.9271, 0.47711855, 84.9271, 586, 200, 63.456768, -6.67966, -63.456768, 6.67966, 495, 353, 52.00592, -21.470335, -52.00592, 21.470335, 350, 307, 0, 0, 0, 0, 324, 388)
 }
 point_count = 6
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ykhgn"]
+atlas = ExtResource("19_mf5eb")
+region = Rect2(0, 0, 228, 229)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3j13n"]
+atlas = ExtResource("19_mf5eb")
+region = Rect2(228, 0, 228, 229)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fuu62"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_ykhgn")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_3j13n")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxqhg"]
+atlas = ExtResource("20_vfd8h")
+region = Rect2(0, 0, 82, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgiis"]
+atlas = ExtResource("20_vfd8h")
+region = Rect2(82, 0, 82, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i6dyd"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_rxqhg")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_jgiis")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="DoorWallNode2D" type="Node2D" unique_id=191478810]
 script = ExtResource("1_wdnkk")
@@ -151,9 +196,18 @@ progress = 25.404907
 loop = false
 script = ExtResource("17_qlp5i")
 
-[node name="FireflyLanternSprite" type="Sprite2D" parent="FireflyLantern/Path2D/PathFollow2D" unique_id=207799441]
-rotation = 1.9198622
-texture = ExtResource("17_ppoal")
+[node name="Glow" type="AnimatedSprite2D" parent="FireflyLantern/Path2D/PathFollow2D" unique_id=1453085854]
+position = Vector2(-0.87557983, 0.48309326)
+rotation = 1.834341
+sprite_frames = SubResource("SpriteFrames_fuu62")
+autoplay = "default"
+
+[node name="FireflyLanternSprite" type="AnimatedSprite2D" parent="FireflyLantern/Path2D/PathFollow2D" unique_id=1166256041]
+position = Vector2(-0.8755699, 0.48306525)
+rotation = 1.834341
+scale = Vector2(1.0000001, 1.0000001)
+sprite_frames = SubResource("SpriteFrames_i6dyd")
+autoplay = "default"
 
 [connection signal="pressed" from="RightButton2" to="." method="_on_right_button_2_pressed"]
 [connection signal="pressed" from="LeftButton2" to="." method="_on_left_button_2_pressed"]
