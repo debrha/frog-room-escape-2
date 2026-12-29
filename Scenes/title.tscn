@@ -17,14 +17,23 @@ position = Vector2(973, 459.99997)
 scale = Vector2(0.87698895, 0.876989)
 texture = ExtResource("2_2qdx2")
 
-[node name="ButtonContinue" type="Sprite2D" parent="." unique_id=1481307838]
-position = Vector2(957, 866)
-texture = ExtResource("3_3eqdi")
+[node name="NewGameButton" type="TextureButton" parent="." unique_id=1511341116]
+offset_left = 503.0
+offset_top = 831.0
+offset_right = 787.0
+offset_bottom = 901.0
+texture_normal = ExtResource("4_yu0ss")
 
-[node name="ButtonNewGame" type="Sprite2D" parent="." unique_id=432030206]
-position = Vector2(645, 866)
-texture = ExtResource("4_yu0ss")
+[node name="ContinueButton" type="TextureButton" parent="." unique_id=834631363]
+offset_left = 815.0
+offset_top = 831.0
+offset_right = 1099.0
+offset_bottom = 901.0
+texture_normal = ExtResource("3_3eqdi")
 
-[node name="ButtonSettings" type="Sprite2D" parent="." unique_id=1601892392]
-position = Vector2(1269, 866)
-texture = ExtResource("5_6aagf")
+[node name="SettingsButton" type="TextureButton" parent="." unique_id=324192719]
+offset_left = 1127.0
+offset_top = 831.0
+offset_right = 1411.0
+offset_bottom = 901.0
+texture_normal = ExtResource("5_6aagf")
