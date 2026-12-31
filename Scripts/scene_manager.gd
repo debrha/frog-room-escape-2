@@ -29,7 +29,7 @@ func _ready():
 
 		scenes[scene_name] = instance
 
-	switch_scene("bed")
+	switch_scene("title")
 
 
 func switch_scene(scene_name: String):
