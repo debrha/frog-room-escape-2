@@ -17,6 +17,7 @@ func _ready() -> void:
 func _on_key_used():
 	open.visible = true
 	unlit.visible = true
+	$KeyInLock.visible = true
 	state = ItemState.OPEN
 	$WindowOpen.play()
 	GameManager.object_cabinet_clicked.emit()

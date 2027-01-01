@@ -219,7 +219,6 @@ texture = ExtResource("16_l210q")
 
 [node name="MetalClank" type="AudioStreamPlayer" parent="TeapotClick" unique_id=1597438830]
 stream = ExtResource("19_5vg5e")
-volume_db = 10.947
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TeapotClick" unique_id=538700882]
 position = Vector2(1547, 348)

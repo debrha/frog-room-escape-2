@@ -10,7 +10,7 @@ script = ExtResource("1_mk1ro")
 
 [node name="BGMusic" type="AudioStreamPlayer" parent="." unique_id=20302602]
 stream = ExtResource("2_8bihv")
-volume_db = -21.439
+volume_db = -31.439
 autoplay = true
 
 [node name="FireSound" type="AudioStreamPlayer" parent="." unique_id=2080716028]

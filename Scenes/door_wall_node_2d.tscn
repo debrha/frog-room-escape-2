@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://cqu8chal3b3mm" path="res://Scripts/staff.gd" id="11_f0k5n"]
 [ext_resource type="Texture2D" uid="uid://hv1xdaee6k42" path="res://Resources/Art/LanternLit@0.75x.png" id="12_telmn"]
 [ext_resource type="Texture2D" uid="uid://bjc55hp1c8h2a" path="res://Resources/Art/STaff.png" id="13_f0k5n"]
+[ext_resource type="Texture2D" uid="uid://c8j3ggo223dbl" path="res://Resources/Art/KeyInLock.png" id="13_fuu62"]
 [ext_resource type="Texture2D" uid="uid://be1kwglub55wk" path="res://Resources/Art/Firefly2.png" id="14_imlv0"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="15_t3hhw"]
 [ext_resource type="Script" uid="uid://2uk24g2ke4e2" path="res://Scripts/cabinet_path_follow_2d.gd" id="17_qlp5i"]
@@ -137,6 +138,12 @@ position = Vector2(321, 411.99997)
 scale = Vector2(1.0000001, 1)
 texture = ExtResource("12_telmn")
 
+[node name="KeyInLock" type="Sprite2D" parent="Cabinet" unique_id=1321017894]
+visible = false
+position = Vector2(320.00003, 603.00006)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("13_fuu62")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cabinet" unique_id=874654885]
 position = Vector2(317, 422)
 scale = Vector2(1.3, 1)
@@ -156,10 +163,6 @@ texture = ExtResource("13_f0k5n")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Staff" unique_id=841625493]
 position = Vector2(539, 587)
 shape = SubResource("RectangleShape2D_j6pv1")
-
-[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=2027608071]
-position = Vector2(960, 540)
-texture = ExtResource("15_t3hhw")
 
 [node name="Firefly2" type="Sprite2D" parent="." unique_id=367705789]
 visible = false
@@ -211,6 +214,10 @@ rotation = 1.834341
 scale = Vector2(1.0000001, 1.0000001)
 sprite_frames = SubResource("SpriteFrames_i6dyd")
 autoplay = "default"
+
+[node name="DarkRoomOverlay" type="Sprite2D" parent="." unique_id=2027608071]
+position = Vector2(960, 540)
+texture = ExtResource("15_t3hhw")
 
 [connection signal="pressed" from="RightButton2" to="." method="_on_right_button_2_pressed"]
 [connection signal="pressed" from="LeftButton2" to="." method="_on_left_button_2_pressed"]
