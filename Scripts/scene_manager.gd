@@ -2,7 +2,10 @@ extends Node
 
 var scenes = {}
 var current_scene: Node
-   
+
+# Track the state of the window
+var is_window_open = false
+
 const SCENE_PATHS = {
 	"bed": "res://Scenes/bed_wall_node_2d.tscn",
 	"door": "res://Scenes/door_wall_node_2d.tscn",
@@ -47,4 +50,12 @@ func _on_fire_lit():
 	$FireSound.play()
 	
 func _on_object_window_clicked():
-	$OutsideSound.play()
+	# Toggle the state
+	is_window_open = !is_window_open
+	
+	if is_window_open:
+		# Play outside sound when window is opened
+		$OutsideSound.play()
+	else:
+		# Stop outside sound when window is closed
+		$OutsideSound.stop()

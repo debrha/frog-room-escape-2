@@ -3,9 +3,6 @@
 [ext_resource type="Script" uid="uid://djryvt46bfco3" path="res://Scripts/title.gd" id="1_6aagf"]
 [ext_resource type="Texture2D" uid="uid://be8ejvrow6lmf" path="res://Resources/Art/TitleScreenBkgd.png" id="1_yosvi"]
 [ext_resource type="Texture2D" uid="uid://ctd12g00pygv1" path="res://Resources/Art/NightHopTitle.png" id="2_2qdx2"]
-[ext_resource type="Texture2D" uid="uid://cops3u7dgl2bw" path="res://Resources/Art/ButtonContinue.png" id="3_3eqdi"]
-[ext_resource type="Texture2D" uid="uid://dlo3h52gnffin" path="res://Resources/Art/ButtonNewGame.png" id="4_yu0ss"]
-[ext_resource type="Texture2D" uid="uid://dit2pyoupcgww" path="res://Resources/Art/ButtonSettings.png" id="5_6aagf"]
 [ext_resource type="Texture2D" uid="uid://b51uug0rnm31r" path="res://Resources/Art/PlayButtonBase.png" id="5_yu0ss"]
 [ext_resource type="Texture2D" uid="uid://datjgfpgwcjeq" path="res://Resources/Art/PlayButtonPressed.png" id="6_6aagf"]
 [ext_resource type="Texture2D" uid="uid://chuneutsiaid" path="res://Resources/Art/PlayButtonHover.png" id="7_kyk5u"]
@@ -39,7 +36,7 @@ tracks/1/keys = {
 }
 
 [sub_resource type="Animation" id="Animation_2qdx2"]
-length = 0.001
+length = 4.0333333
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -83,24 +80,6 @@ position = Vector2(972.99994, -364.0001)
 scale = Vector2(0.87698895, 0.876989)
 texture = ExtResource("2_2qdx2")
 
-[node name="NewGameButton" type="TextureButton" parent="." unique_id=1511341116]
-visible = false
-offset_left = 503.0
-offset_top = 831.0
-offset_right = 787.0
-offset_bottom = 901.0
-texture_normal = ExtResource("4_yu0ss")
-texture_pressed = ExtResource("4_yu0ss")
-texture_hover = ExtResource("4_yu0ss")
-
-[node name="ContinueButton" type="TextureButton" parent="." unique_id=834631363]
-visible = false
-offset_left = 815.0
-offset_top = 831.0
-offset_right = 1099.0
-offset_bottom = 901.0
-texture_normal = ExtResource("3_3eqdi")
-
 [node name="PlayButton" type="TextureButton" parent="." unique_id=1387882782]
 anchors_preset = 8
 anchor_left = 0.5
@@ -119,14 +98,6 @@ action_mode = 0
 texture_normal = ExtResource("5_yu0ss")
 texture_pressed = ExtResource("6_6aagf")
 texture_hover = ExtResource("7_kyk5u")
-
-[node name="SettingsButton" type="TextureButton" parent="." unique_id=324192719]
-visible = false
-offset_left = 1127.0
-offset_top = 831.0
-offset_right = 1411.0
-offset_bottom = 901.0
-texture_normal = ExtResource("5_6aagf")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=494382649]
 offset_left = -42.0

@@ -14,7 +14,7 @@
 [ext_resource type="AudioStream" uid="uid://d2fen0n6x8uao" path="res://Resources/SoundEffects/freesound_community-match-lighting-candle-81020.mp3" id="10_iv85e"]
 [ext_resource type="Script" uid="uid://cct32loj620ut" path="res://Scenes/matches.gd" id="10_l1fjy"]
 [ext_resource type="Texture2D" uid="uid://bgxlinw8fvohq" path="res://Resources/Art/DarkRoomOverlay@0.75x.png" id="11_da3bv"]
-[ext_resource type="Script" uid="uid://bkr7a84mcsr15" path="res://Scripts/chair_click.gd" id="12_j4oy4"]
+[ext_resource type="Script" uid="uid://f3xeahngj4um" path="res://Scripts/chair_drop.gd" id="15_5bxd1"]
 [ext_resource type="Texture2D" uid="uid://babrdo3auhu22" path="res://Resources/Art/Teapot.png" id="16_bn67i"]
 [ext_resource type="Script" uid="uid://denqfoga5eqho" path="res://Scripts/teapot_control.gd" id="17_gfwgg"]
 [ext_resource type="AudioStream" uid="uid://c2aa1hdv3n21c" path="res://Resources/SoundEffects/MetalClank.mp3" id="17_qlj0a"]
@@ -29,9 +29,6 @@ size = Vector2(87, 626)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bpa3v"]
 size = Vector2(96, 102)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_5agj7"]
-size = Vector2(378, 547)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c55aw"]
 size = Vector2(48.580017, 50)
@@ -114,13 +111,15 @@ offset_right = 76.0
 offset_bottom = 591.0
 texture_normal = ExtResource("5_h6sxt")
 
-[node name="ChairClick" type="Area2D" parent="." unique_id=37223748]
-script = ExtResource("12_j4oy4")
-
-[node name="ChairClickCollisionShape2D" type="CollisionShape2D" parent="ChairClick" unique_id=1786199841]
-visible = false
-position = Vector2(445, 677)
-shape = SubResource("RectangleShape2D_5agj7")
+[node name="ChairClick" type="ColorRect" parent="." unique_id=1124149983]
+custom_minimum_size = Vector2(20, 20)
+offset_left = 293.0
+offset_top = 433.0
+offset_right = 587.0
+offset_bottom = 786.0
+scale = Vector2(1.324884, 1.274588)
+color = Color(1, 1, 1, 0)
+script = ExtResource("15_5bxd1")
 
 [node name="TeapotControl" type="ColorRect" parent="." unique_id=132117358]
 offset_left = 1020.99994
